@@ -1,0 +1,246 @@
+{
+ "schema": 1,
+ "plan": {
+  "task": "T2VA",
+  "runtime_task": null,
+  "roles": [],
+  "report_mode": "full",
+  "sampling_steps": 20,
+  "forward_rule": "sigma_intervals",
+  "expected_forwards": 19,
+  "evidence": "roles",
+  "warnings": [],
+  "detail": "deep",
+  "regen_policy": "auto",
+  "focus": "request",
+  "base_candidates": [
+   "input_preparation",
+   "text_encoder",
+   "latent_preparation",
+   "sampling_setup",
+   "denoising",
+   "video_vae_decode",
+   "audio_vae_decode",
+   "export"
+  ],
+  "regen_hook": "time_on_entry"
+ },
+ "metadata": {
+  "request_id": "15215438-b9e3-447e-92de-d0f76d26d0a8",
+  "controls": {
+   "steps": 20,
+   "seconds": 5,
+   "seed": 1101,
+   "batch_size": 1
+  },
+  "clock": {
+   "t0_wall_ns": 1795319750773530107,
+   "t0_perf_ns": 1368185388307669
+  },
+  "response": {
+   "size": "1344x768",
+   "seconds": "5.166667",
+   "inference_time_s": 72.11594179295935,
+   "peak_memory_mb": 48110.0
+  },
+  "output": {
+   "path": "accept/probe-run.mp4",
+   "bytes": 431121
+  }
+ },
+ "regeneration": {
+  "execution": "skipped",
+  "timing": "skipped",
+  "wall_ms_by_call": []
+ },
+ "spans": [
+  {
+   "id": "9f6a6ca9901e46e7b730b1f3bda965ff",
+   "parent": null,
+   "phase": "request",
+   "name": "end_to_end",
+   "attrs": {},
+   "status": "measured",
+   "gpu_ms": null,
+   "start_ns": 26805,
+   "end_ns": 72341024614,
+   "wall_ms": 72340.997809
+  },
+  {
+   "id": "1b0f847fc242457a9d565979fb572afe",
+   "parent": "9f6a6ca9901e46e7b730b1f3bda965ff",
+   "phase": "base",
+   "name": "client_submit",
+   "attrs": {},
+   "status": "measured",
+   "gpu_ms": null,
+   "start_ns": 43338,
+   "end_ns": 39078514,
+   "wall_ms": 39.035176
+  },
+  {
+   "id": "8fdb74d7f3f7469783cda25ad0477f1e",
+   "parent": "9f6a6ca9901e46e7b730b1f3bda965ff",
+   "phase": "base",
+   "name": "client_wait",
+   "attrs": {},
+   "status": "measured",
+   "gpu_ms": null,
+   "start_ns": 39126243,
+   "end_ns": 72332569119,
+   "wall_ms": 72293.442876
+  },
+  {
+   "id": "b82ef2ebed2d46eaa795fc672f9b94da",
+   "parent": "9f6a6ca9901e46e7b730b1f3bda965ff",
+   "phase": "base",
+   "name": "content_download",
+   "attrs": {},
+   "status": "measured",
+   "gpu_ms": null,
+   "start_ns": 72332675757,
+   "end_ns": 72341005211,
+   "wall_ms": 8.329454
+  },
+  {
+   "id": "43e345ea82a34b9d98cad5df9872bc59",
+   "parent": "9f6a6ca9901e46e7b730b1f3bda965ff",
+   "phase": "base",
+   "name": "generation_latency",
+   "attrs": {
+    "source": "docker-log"
+   },
+   "status": "measured",
+   "gpu_ms": null,
+   "start_ns": 40395013,
+   "end_ns": 72158505733,
+   "wall_ms": 72118.11072
+  },
+  {
+   "id": "17c04170bf7545ada6cddf9c73f25e3e",
+   "parent": "43e345ea82a34b9d98cad5df9872bc59",
+   "phase": "base",
+   "name": "input_preparation",
+   "attrs": {
+    "source": "docker-log"
+   },
+   "status": "measured",
+   "gpu_ms": null,
+   "start_ns": 41012997,
+   "end_ns": 41058053,
+   "wall_ms": 0.045056
+  },
+  {
+   "id": "11ef5ac4bfd244b18021591f8d4ba8e0",
+   "parent": "43e345ea82a34b9d98cad5df9872bc59",
+   "phase": "base",
+   "name": "partition_admission",
+   "attrs": {
+    "source": "docker-log"
+   },
+   "status": "measured",
+   "gpu_ms": null,
+   "start_ns": 41065733,
+   "end_ns": 41071877,
+   "wall_ms": 0.006144
+  },
+  {
+   "id": "1229189038d04b6180cd217aa143cf3c",
+   "parent": "43e345ea82a34b9d98cad5df9872bc59",
+   "phase": "base",
+   "name": "text_encoder",
+   "attrs": {
+    "source": "docker-log"
+   },
+   "status": "measured",
+   "gpu_ms": null,
+   "start_ns": 41164805,
+   "end_ns": 46766853,
+   "wall_ms": 5.602048
+  },
+  {
+   "id": "ac03ea33825a413a9df942fb50ea42ca",
+   "parent": "43e345ea82a34b9d98cad5df9872bc59",
+   "phase": "base",
+   "name": "visual_encoding",
+   "attrs": {
+    "source": "docker-log"
+   },
+   "status": "measured",
+   "gpu_ms": null,
+   "start_ns": 99970053,
+   "end_ns": 100034821,
+   "wall_ms": 0.064768
+  },
+  {
+   "id": "b8057b98fddf4733bf1ab81895d23814",
+   "parent": "43e345ea82a34b9d98cad5df9872bc59",
+   "phase": "base",
+   "name": "audio_encoding",
+   "attrs": {
+    "source": "docker-log"
+   },
+   "status": "measured",
+   "gpu_ms": null,
+   "start_ns": 100806917,
+   "end_ns": 100851973,
+   "wall_ms": 0.045056
+  },
+  {
+   "id": "970fa41f5e38493a8726262436cb6734",
+   "parent": "43e345ea82a34b9d98cad5df9872bc59",
+   "phase": "base",
+   "name": "latent_preparation",
+   "attrs": {
+    "source": "docker-log"
+   },
+   "status": "measured",
+   "gpu_ms": null,
+   "start_ns": 150110981,
+   "end_ns": 166900997,
+   "wall_ms": 16.790016
+  },
+  {
+   "id": "d1f4b8b3338f4e37913015ecc8c682c4",
+   "parent": "43e345ea82a34b9d98cad5df9872bc59",
+   "phase": "base",
+   "name": "sampling_setup",
+   "attrs": {
+    "source": "docker-log"
+   },
+   "status": "measured",
+   "gpu_ms": null,
+   "start_ns": 168972037,
+   "end_ns": 169399045,
+   "wall_ms": 0.427008
+  },
+  {
+   "id": "485d90774a874fed9976613b6a53e13b",
+   "parent": "43e345ea82a34b9d98cad5df9872bc59",
+   "phase": "base",
+   "name": "denoising",
+   "attrs": {
+    "source": "docker-log"
+   },
+   "status": "measured",
+   "gpu_ms": null,
+   "start_ns": 169430789,
+   "end_ns": 64684139013,
+   "wall_ms": 64514.708224
+  },
+  {
+   "id": "1111a026c67a40e79db5ad8866c2aa9c",
+   "parent": "43e345ea82a34b9d98cad5df9872bc59",
+   "phase": "base",
+   "name": "decoding",
+   "attrs": {
+    "source": "docker-log"
+   },
+   "status": "measured",
+   "gpu_ms": null,
+   "start_ns": 67165394949,
+   "end_ns": 72057677829,
+   "wall_ms": 4892.28288
+  }
+ ]
+}
