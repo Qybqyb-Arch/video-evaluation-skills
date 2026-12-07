@@ -33,7 +33,7 @@ def main():
     ap.add_argument("--payload", type=Path, help="Optional non-secret JSON generation parameters")
     ap.add_argument("--timeout", type=float, default=7200)
     ap.add_argument("--poll", type=float, default=5)
-    ap.add_argument("--image-root", type=Path, required=True)
+    ap.add_argument("--image-root", type=Path, help="existing reference images; defaults to the official cache")
     ap.add_argument("--reference", type=Path, required=True)
     source = ap.add_mutually_exclusive_group(required=True)
     source.add_argument("--uri-map", type=Path, help="JSON object mapping image names to server-visible URIs")

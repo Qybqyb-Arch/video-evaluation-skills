@@ -11,6 +11,8 @@
 | [VBench-I2V](vbench-i2v-evaluation/SKILL.md) | 图生视频，10 个维度 | 每个参考图与提示词配对 5 次 |
 | [AVGen-Bench](avbench-evaluation/SKILL.md) | 带音轨的视频，默认 6 项本地指标，可选完整 11 项 | 5 次，各指标可共用视频 |
 
+VBench-I2V 标准评测首次用图时会自动获取官方裁剪图包（约 2.46 GB），之后跨任务复用本机缓存。只列任务清单可以离线进行。
+
 ## MiniMax H3 推理耗时测试
 
 [h3-inference-profiler](h3-inference-profiler/SKILL.md) 可测量请求的端到端耗时，或利用阶段记录和 GPU 探针细查去噪、VAE 解码及高清再生成的耗时。可接入已有推理服务，也可以离线分析已有记录。简版和详细版均可导出中文 PDF。

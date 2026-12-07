@@ -15,13 +15,14 @@ PY S/scripts/make_tasks.py --root W --ratio 16-9 --per-dim 20
 
 ## 2. 绑定参考图、模型与输出
 
-按 [准备环境](environment.md) 获取图片与评分端。核对模型期望的比例及实际输入图，生成前执行：
+官方图文配对可直接执行以下命令。第一次核对输入时会自动下载官方裁剪图包并解出本计划用到的图片。其他模型的生成器可以从第二条命令的标准输出取得本次 `IMG` 路径，两条命令共用同一份缓存。
 
 ```text
-PY S/scripts/check_inputs.py --tasks W/tasks_i2v.json --image-root IMG --record W/images.json --decode
+PY S/scripts/check_inputs.py --tasks W/tasks_i2v.json --record W/images.json --decode
+PY S/scripts/prepare_images.py --tasks W/tasks_i2v.json
 ```
 
-对每条任务，把 `IMG/image_name` 作为首帧图像条件，将 `prompt` 原文传入模型；支持种子时使用 `seed`。将输出保存为 `W/videos/<output_name>`。模型接口若要求上传，记录源图哈希与服务返回的文件 ID。记录模型版本、采样设置、分辨率、帧率、时长、请求 ID 和文件对应关系；任务索引用于区分独立生成的样本。需要断点恢复时先核对已有输出和服务作业状态。若服务在提交后中断、结果状态不明，先查询该次请求。
+对每条任务，把 `IMG/image_name` 作为首帧图像条件，将 `prompt` 原文传入模型；支持种子时使用 `seed`。将输出保存为 `W/videos/<output_name>`。已有同版官方图片或已传到另一台执行机时，可显式传 `--image-root IMG` 直接读盘。缓存位置、断点恢复和其他比例见[环境说明](environment.md)。模型接口若要求上传，记录源图哈希与服务返回的文件 ID。记录模型版本、采样设置、分辨率、帧率、时长、请求 ID 和文件对应关系；任务索引用于区分独立生成的样本。需要断点恢复时先核对已有输出和服务作业状态。若服务在提交后中断、结果状态不明，先查询该次请求。
 
 使用 H3 兼容 API 的示例（其他生成器直接使用自己的 I2V 接口）：
 

@@ -47,8 +47,9 @@ def audit(dim, raw, tasks):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
-    for name in ("repo", "tasks", "image-root", "videos-path", "results-root", "reference"):
+    for name in ("repo", "tasks", "videos-path", "results-root", "reference"):
         ap.add_argument("--" + name, type=Path, required=True)
+    ap.add_argument("--image-root", type=Path, help="existing reference images; defaults to the official cache")
     ap.add_argument("--dimension", choices=DIMS, required=True)
     ap.add_argument("--device", default="cuda", help="device accepted by the official scorer")
     ap.add_argument("--cache-dir", type=Path)

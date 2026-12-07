@@ -7,6 +7,7 @@ from pathlib import Path
 import subprocess
 
 from make_tasks import digest, load, save
+from prepare_images import prepare_images
 
 
 def image_hash(path):
@@ -39,6 +40,8 @@ def videos_for(tasks, root):
 
 
 def verify_images(tasks, root, reference, plan):
+    if root is None:
+        root = prepare_images(tasks, plan["ratio"])
     images = images_for(tasks, root)
     hashes = {name: image_hash(path) for name, path in images.items()}
     if reference:
@@ -53,7 +56,7 @@ def verify_images(tasks, root, reference, plan):
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--tasks", type=Path, required=True)
-    ap.add_argument("--image-root", type=Path, required=True)
+    ap.add_argument("--image-root", type=Path, help="existing reference images; defaults to the official cache")
     ap.add_argument("--videos-path", type=Path)
     ap.add_argument("--record", type=Path, help="write the generation-time image record")
     ap.add_argument("--reference", type=Path, help="compare against an existing image record")
