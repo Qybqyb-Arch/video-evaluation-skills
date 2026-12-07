@@ -1,0 +1,300 @@
+{
+ "suite": "AVGen-Bench",
+ "tool": "文本生成带音轨的视频。使用微软 AVGen-Bench 的视听质量、同步和语义等模块，按运行记录列出实际评分项。",
+ "source": "https://github.com/microsoft/AVGen-Bench",
+ "snapshot": "随技能发布的官方表快照（采集日期未记录）",
+ "heading": "AVGen-Bench 官方排行榜对比",
+ "metrics": {
+  "Vis": {
+   "label": "视觉质量",
+   "unit": "原始分",
+   "factor": 1,
+   "lower": false
+  },
+  "Aud (PQ)": {
+   "label": "音频感知质量",
+   "unit": "PQ 原始分",
+   "factor": 1,
+   "lower": false
+  },
+  "AV": {
+   "label": "视听同步",
+   "unit": "秒",
+   "factor": 1,
+   "lower": true
+  },
+  "Lip": {
+   "label": "唇形同步",
+   "unit": "帧",
+   "factor": 1,
+   "lower": true
+  },
+  "Face": {
+   "label": "人脸一致性",
+   "unit": "分",
+   "factor": 1,
+   "lower": false
+  },
+  "Lo-Phy": {
+   "label": "低层物理",
+   "unit": "原始分",
+   "factor": 1,
+   "lower": false
+  },
+  "Text": {
+   "label": "文本一致性",
+   "unit": "分",
+   "factor": 1,
+   "lower": false
+  },
+  "Music": {
+   "label": "音乐匹配",
+   "unit": "分",
+   "factor": 1,
+   "lower": false
+  },
+  "Speech": {
+   "label": "语音内容",
+   "unit": "分",
+   "factor": 1,
+   "lower": false
+  },
+  "Hi-Phy": {
+   "label": "高层物理",
+   "unit": "分",
+   "factor": 1,
+   "lower": false
+  },
+  "Holistic": {
+   "label": "整体观感",
+   "unit": "分",
+   "factor": 1,
+   "lower": false
+  }
+ },
+ "models": [
+  {
+   "model": "Seedance 2.0",
+   "scores": {
+    "Vis": 0.945,
+    "Aud (PQ)": 7.15,
+    "AV": 0.15,
+    "Lip": 4.14,
+    "Face": 60.95,
+    "Lo-Phy": 3.89,
+    "Text": 74.83,
+    "Music": 28.12,
+    "Speech": 94.09,
+    "Hi-Phy": 83.16,
+    "Holistic": 89.61
+   }
+  },
+  {
+   "model": "Veo 3.1-fast",
+   "scores": {
+    "Vis": 0.96,
+    "Aud (PQ)": 6.64,
+    "AV": 0.21,
+    "Lip": 2.39,
+    "Face": 52.77,
+    "Lo-Phy": 3.68,
+    "Text": 75.1,
+    "Music": 3.13,
+    "Speech": 94.53,
+    "Hi-Phy": 67.43,
+    "Holistic": 86.27
+   }
+  },
+  {
+   "model": "Veo 3.1-quality",
+   "scores": {
+    "Vis": 0.954,
+    "Aud (PQ)": 6.77,
+    "AV": 0.24,
+    "Lip": 3.59,
+    "Face": 52.9,
+    "Lo-Phy": 3.74,
+    "Text": 76.53,
+    "Music": 5.0,
+    "Speech": 96.09,
+    "Hi-Phy": 68.53,
+    "Holistic": 84.1
+   }
+  },
+  {
+   "model": "Sora-2",
+   "scores": {
+    "Vis": 0.848,
+    "Aud (PQ)": 5.91,
+    "AV": 0.25,
+    "Lip": 4.5,
+    "Face": 51.17,
+    "Lo-Phy": 4.05,
+    "Text": 74.84,
+    "Music": 7.81,
+    "Speech": 88.63,
+    "Hi-Phy": 78.95,
+    "Holistic": 88.89
+   }
+  },
+  {
+   "model": "Wan2.6",
+   "scores": {
+    "Vis": 0.959,
+    "Aud (PQ)": 7.15,
+    "AV": 0.3,
+    "Lip": 4.32,
+    "Face": 49.27,
+    "Lo-Phy": 3.69,
+    "Text": 76.95,
+    "Music": 1.75,
+    "Speech": 89.33,
+    "Hi-Phy": 66.92,
+    "Holistic": 80.98
+   }
+  },
+  {
+   "model": "Seedance-1.5 Pro",
+   "scores": {
+    "Vis": 0.97,
+    "Aud (PQ)": 7.48,
+    "AV": 0.26,
+    "Lip": 3.43,
+    "Face": 54.42,
+    "Lo-Phy": 3.72,
+    "Text": 38.28,
+    "Music": 1.88,
+    "Speech": 93.45,
+    "Hi-Phy": 66.88,
+    "Holistic": 77.38
+   }
+  },
+  {
+   "model": "Kling-V2.6",
+   "scores": {
+    "Vis": 0.906,
+    "Aud (PQ)": 6.93,
+    "AV": 0.21,
+    "Lip": 2.3,
+    "Face": 57.33,
+    "Lo-Phy": 3.84,
+    "Text": 14.52,
+    "Music": 5.0,
+    "Speech": 89.62,
+    "Hi-Phy": 63.92,
+    "Holistic": 76.74
+   }
+  },
+  {
+   "model": "LTX-2.3",
+   "scores": {
+    "Vis": 0.858,
+    "Aud (PQ)": 7.11,
+    "AV": 0.36,
+    "Lip": 2.0,
+    "Face": 45.06,
+    "Lo-Phy": 3.99,
+    "Text": 54.17,
+    "Music": 1.38,
+    "Speech": 86.66,
+    "Hi-Phy": 64.31,
+    "Holistic": 65.22
+   }
+  },
+  {
+   "model": "NanoBanana2 + MOVA",
+   "scores": {
+    "Vis": 0.89,
+    "Aud (PQ)": 6.71,
+    "AV": 0.44,
+    "Lip": 2.7,
+    "Face": 41.33,
+    "Lo-Phy": 3.91,
+    "Text": 68.26,
+    "Music": 0.59,
+    "Speech": 82.45,
+    "Hi-Phy": 60.95,
+    "Holistic": 72.48
+   }
+  },
+  {
+   "model": "LTX-2",
+   "scores": {
+    "Vis": 0.828,
+    "Aud (PQ)": 6.84,
+    "AV": 0.23,
+    "Lip": 4.76,
+    "Face": 48.53,
+    "Lo-Phy": 4.05,
+    "Text": 24.76,
+    "Music": 5.75,
+    "Speech": 87.07,
+    "Hi-Phy": 60.2,
+    "Holistic": 66.59
+   }
+  },
+  {
+   "model": "Emu3.5 + MOVA",
+   "scores": {
+    "Vis": 0.911,
+    "Aud (PQ)": 6.8,
+    "AV": 0.38,
+    "Lip": 4.83,
+    "Face": 48.44,
+    "Lo-Phy": 3.89,
+    "Text": 64.72,
+    "Music": 0.62,
+    "Speech": 81.74,
+    "Hi-Phy": 55.85,
+    "Holistic": 66.55
+   }
+  },
+  {
+   "model": "Wan2.2 + HunyuanVideo-Foley",
+   "scores": {
+    "Vis": 0.936,
+    "Aud (PQ)": 6.6,
+    "AV": 0.23,
+    "Lip": 5.38,
+    "Face": 36.23,
+    "Lo-Phy": 3.9,
+    "Text": 48.46,
+    "Music": 3.44,
+    "Speech": 53.4,
+    "Hi-Phy": 54.11,
+    "Holistic": 60.63
+   }
+  },
+  {
+   "model": "Ovi",
+   "scores": {
+    "Vis": 0.839,
+    "Aud (PQ)": 6.31,
+    "AV": 0.37,
+    "Lip": 5.4,
+    "Face": 49.05,
+    "Lo-Phy": 3.93,
+    "Text": 41.36,
+    "Music": 11.25,
+    "Speech": 76.49,
+    "Hi-Phy": 52.92,
+    "Holistic": 57.45
+   }
+  }
+ ],
+ "top_total_model": "Seedance 2.0",
+ "metric_groups": [
+  [
+   "视听质量",
+   "Q-Align 评估视觉质量；AudioBox-Aesthetics 给出音频感知质量。"
+  ],
+  [
+   "同步与内容",
+   "Synchformer 和 SyncNet 测量音画、唇形偏移；Face 与 VideoPhy2 评估人脸与低层物理。"
+  ],
+  [
+   "扩展指标",
+   "全套评测还覆盖文本、音乐、语音、高层物理和整体观感；按本次选项展示。"
+  ]
+ ]
+}

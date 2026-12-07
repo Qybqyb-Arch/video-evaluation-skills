@@ -1,0 +1,1672 @@
+{
+ "suite": "VBench 1.0",
+ "tool": "文生视频。16 个维度衡量视觉质量、时间一致性和语义表达。",
+ "source": "https://huggingface.co/spaces/Vchitect/VBench_Leaderboard",
+ "snapshot": "2026-11-11",
+ "heading": "VBench 16 维官方排行榜对比",
+ "metrics": {
+  "subject_consistency": {
+   "label": "主体一致性",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "background_consistency": {
+   "label": "背景一致性",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "temporal_flickering": {
+   "label": "时间闪烁",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "motion_smoothness": {
+   "label": "运动平滑度",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "dynamic_degree": {
+   "label": "动态程度",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "aesthetic_quality": {
+   "label": "美学质量",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "imaging_quality": {
+   "label": "成像质量",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "object_class": {
+   "label": "物体类别",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "multiple_objects": {
+   "label": "多物体",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "human_action": {
+   "label": "人类动作",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "color": {
+   "label": "颜色",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "spatial_relationship": {
+   "label": "空间关系",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "scene": {
+   "label": "场景",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "appearance_style": {
+   "label": "外观风格",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "temporal_style": {
+   "label": "时间风格",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "overall_consistency": {
+   "label": "整体一致性",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  }
+ },
+ "models": [
+  {
+   "model": "HiDream-O1-Video",
+   "scores": {
+    "subject_consistency": 99.3,
+    "background_consistency": 99.07,
+    "temporal_flickering": 99.59,
+    "motion_smoothness": 99.3,
+    "dynamic_degree": 80.09,
+    "aesthetic_quality": 72.19,
+    "imaging_quality": 73.73,
+    "object_class": 99.56,
+    "multiple_objects": 97.04,
+    "human_action": 100.0,
+    "color": 94.64,
+    "spatial_relationship": 98.06,
+    "scene": 67.0,
+    "appearance_style": 27.14,
+    "temporal_style": 29.03,
+    "overall_consistency": 26.68
+   }
+  },
+  {
+   "model": "Vivy-R-Vision-3B",
+   "scores": {
+    "subject_consistency": 99.22,
+    "background_consistency": 98.98,
+    "temporal_flickering": 99.58,
+    "motion_smoothness": 99.26,
+    "dynamic_degree": 80.8,
+    "aesthetic_quality": 72.05,
+    "imaging_quality": 73.58,
+    "object_class": 99.42,
+    "multiple_objects": 96.95,
+    "human_action": 99.6,
+    "color": 95.1,
+    "spatial_relationship": 97.95,
+    "scene": 67.4,
+    "appearance_style": 27.02,
+    "temporal_style": 28.96,
+    "overall_consistency": 26.82
+   }
+  },
+  {
+   "model": "IPOW",
+   "scores": {
+    "subject_consistency": 97.31,
+    "background_consistency": 97.67,
+    "temporal_flickering": 99.76,
+    "motion_smoothness": 97.94,
+    "dynamic_degree": 95.56,
+    "aesthetic_quality": 67.42,
+    "imaging_quality": 68.86,
+    "object_class": 97.43,
+    "multiple_objects": 95.96,
+    "human_action": 97.0,
+    "color": 97.15,
+    "spatial_relationship": 97.8,
+    "scene": 76.32,
+    "appearance_style": 23.6,
+    "temporal_style": 27.59,
+    "overall_consistency": 26.77
+   }
+  },
+  {
+   "model": "Vidu Q1 (2025-04-17)",
+   "scores": {
+    "subject_consistency": 95.8,
+    "background_consistency": 97.11,
+    "temporal_flickering": 99.34,
+    "motion_smoothness": 98.47,
+    "dynamic_degree": 91.85,
+    "aesthetic_quality": 67.32,
+    "imaging_quality": 69.07,
+    "object_class": 97.4,
+    "multiple_objects": 93.89,
+    "human_action": 99.6,
+    "color": 99.04,
+    "spatial_relationship": 93.74,
+    "scene": 67.41,
+    "appearance_style": 22.37,
+    "temporal_style": 26.46,
+    "overall_consistency": 27.24
+   }
+  },
+  {
+   "model": "IPOC (2025-04-14)",
+   "scores": {
+    "subject_consistency": 96.6,
+    "background_consistency": 97.57,
+    "temporal_flickering": 99.78,
+    "motion_smoothness": 97.6,
+    "dynamic_degree": 93.06,
+    "aesthetic_quality": 65.22,
+    "imaging_quality": 69.02,
+    "object_class": 92.41,
+    "multiple_objects": 87.25,
+    "human_action": 98.0,
+    "color": 86.79,
+    "spatial_relationship": 95.46,
+    "scene": 61.45,
+    "appearance_style": 24.01,
+    "temporal_style": 25.87,
+    "overall_consistency": 26.85
+   }
+  },
+  {
+   "model": "JT3.5",
+   "scores": {
+    "subject_consistency": 95.11,
+    "background_consistency": 96.47,
+    "temporal_flickering": 97.83,
+    "motion_smoothness": 98.64,
+    "dynamic_degree": 99.72,
+    "aesthetic_quality": 65.97,
+    "imaging_quality": 70.09,
+    "object_class": 96.34,
+    "multiple_objects": 81.51,
+    "human_action": 97.4,
+    "color": 92.79,
+    "spatial_relationship": 83.67,
+    "scene": 59.45,
+    "appearance_style": 24.98,
+    "temporal_style": 26.14,
+    "overall_consistency": 27.09
+   }
+  },
+  {
+   "model": "Wan2.1 (2025-02-24)",
+   "scores": {
+    "subject_consistency": 96.62,
+    "background_consistency": 97.58,
+    "temporal_flickering": 99.38,
+    "motion_smoothness": 97.42,
+    "dynamic_degree": 94.26,
+    "aesthetic_quality": 63.45,
+    "imaging_quality": 69.63,
+    "object_class": 96.64,
+    "multiple_objects": 86.59,
+    "human_action": 99.2,
+    "color": 94.39,
+    "spatial_relationship": 85.7,
+    "scene": 61.24,
+    "appearance_style": 21.59,
+    "temporal_style": 26.18,
+    "overall_consistency": 27.49
+   }
+  },
+  {
+   "model": "IPOC",
+   "scores": {
+    "subject_consistency": 96.68,
+    "background_consistency": 97.21,
+    "temporal_flickering": 99.11,
+    "motion_smoothness": 97.12,
+    "dynamic_degree": 92.59,
+    "aesthetic_quality": 64.11,
+    "imaging_quality": 68.43,
+    "object_class": 94.14,
+    "multiple_objects": 85.73,
+    "human_action": 99.4,
+    "color": 88.64,
+    "spatial_relationship": 90.55,
+    "scene": 54.01,
+    "appearance_style": 24.59,
+    "temporal_style": 25.79,
+    "overall_consistency": 27.56
+   }
+  },
+  {
+   "model": "MiracleVision V5",
+   "scores": {
+    "subject_consistency": 97.32,
+    "background_consistency": 96.35,
+    "temporal_flickering": 98.62,
+    "motion_smoothness": 99.02,
+    "dynamic_degree": 93.52,
+    "aesthetic_quality": 65.28,
+    "imaging_quality": 65.67,
+    "object_class": 93.04,
+    "multiple_objects": 81.6,
+    "human_action": 98.0,
+    "color": 89.92,
+    "spatial_relationship": 76.22,
+    "scene": 46.8,
+    "appearance_style": 21.72,
+    "temporal_style": 25.16,
+    "overall_consistency": 26.94
+   }
+  },
+  {
+   "model": "Veo 3",
+   "scores": {
+    "subject_consistency": 97.36,
+    "background_consistency": 96.89,
+    "temporal_flickering": 99.3,
+    "motion_smoothness": 99.16,
+    "dynamic_degree": 72.43,
+    "aesthetic_quality": 63.81,
+    "imaging_quality": 68.23,
+    "object_class": 93.89,
+    "multiple_objects": 82.2,
+    "human_action": 99.4,
+    "color": 82.48,
+    "spatial_relationship": 84.26,
+    "scene": 57.43,
+    "appearance_style": 23.55,
+    "temporal_style": 25.97,
+    "overall_consistency": 27.88
+   }
+  },
+  {
+   "model": "LanDiff",
+   "scores": {
+    "subject_consistency": 91.86,
+    "background_consistency": 98.24,
+    "temporal_flickering": 99.42,
+    "motion_smoothness": 97.11,
+    "dynamic_degree": 93.33,
+    "aesthetic_quality": 65.24,
+    "imaging_quality": 65.78,
+    "object_class": 94.86,
+    "multiple_objects": 87.13,
+    "human_action": 96.6,
+    "color": 91.22,
+    "spatial_relationship": 73.58,
+    "scene": 54.84,
+    "appearance_style": 25.6,
+    "temporal_style": 25.28,
+    "overall_consistency": 27.43
+   }
+  },
+  {
+   "model": "Wan2.1",
+   "scores": {
+    "subject_consistency": 95.92,
+    "background_consistency": 97.39,
+    "temporal_flickering": 99.53,
+    "motion_smoothness": 96.92,
+    "dynamic_degree": 94.35,
+    "aesthetic_quality": 61.53,
+    "imaging_quality": 67.28,
+    "object_class": 94.24,
+    "multiple_objects": 81.44,
+    "human_action": 98.8,
+    "color": 87.79,
+    "spatial_relationship": 81.08,
+    "scene": 53.67,
+    "appearance_style": 21.13,
+    "temporal_style": 25.69,
+    "overall_consistency": 27.44
+   }
+  },
+  {
+   "model": "Open-Sora-2.0 (2025-03-18)",
+   "scores": {
+    "subject_consistency": 97.71,
+    "background_consistency": 98.0,
+    "temporal_flickering": 99.4,
+    "motion_smoothness": 98.69,
+    "dynamic_degree": 71.39,
+    "aesthetic_quality": 64.39,
+    "imaging_quality": 65.66,
+    "object_class": 94.5,
+    "multiple_objects": 77.72,
+    "human_action": 95.4,
+    "color": 85.98,
+    "spatial_relationship": 76.18,
+    "scene": 52.71,
+    "appearance_style": 22.98,
+    "temporal_style": 25.91,
+    "overall_consistency": 27.5
+   }
+  },
+  {
+   "model": "Sora",
+   "scores": {
+    "subject_consistency": 96.23,
+    "background_consistency": 96.35,
+    "temporal_flickering": 98.87,
+    "motion_smoothness": 98.74,
+    "dynamic_degree": 79.91,
+    "aesthetic_quality": 63.46,
+    "imaging_quality": 68.28,
+    "object_class": 93.93,
+    "multiple_objects": 70.85,
+    "human_action": 98.2,
+    "color": 80.11,
+    "spatial_relationship": 74.29,
+    "scene": 56.95,
+    "appearance_style": 24.76,
+    "temporal_style": 25.01,
+    "overall_consistency": 26.26
+   }
+  },
+  {
+   "model": "CausVid(2025-01-02 5s)",
+   "scores": {
+    "subject_consistency": 97.53,
+    "background_consistency": 97.19,
+    "temporal_flickering": 96.24,
+    "motion_smoothness": 98.05,
+    "dynamic_degree": 92.69,
+    "aesthetic_quality": 64.15,
+    "imaging_quality": 68.88,
+    "object_class": 92.99,
+    "multiple_objects": 72.15,
+    "human_action": 99.8,
+    "color": 80.17,
+    "spatial_relationship": 64.65,
+    "scene": 56.58,
+    "appearance_style": 24.27,
+    "temporal_style": 25.33,
+    "overall_consistency": 27.51
+   }
+  },
+  {
+   "model": "Wan2.1-T2V-1.3B",
+   "scores": {
+    "subject_consistency": 96.34,
+    "background_consistency": 97.29,
+    "temporal_flickering": 99.49,
+    "motion_smoothness": 97.44,
+    "dynamic_degree": 85.56,
+    "aesthetic_quality": 62.43,
+    "imaging_quality": 66.51,
+    "object_class": 94.3,
+    "multiple_objects": 79.74,
+    "human_action": 98.2,
+    "color": 89.58,
+    "spatial_relationship": 76.46,
+    "scene": 52.73,
+    "appearance_style": 21.28,
+    "temporal_style": 25.32,
+    "overall_consistency": 27.07
+   }
+  },
+  {
+   "model": "Wan2.2-T2V-A14B (Qwen prompt-optimized)",
+   "scores": {
+    "subject_consistency": 97.29,
+    "background_consistency": 97.39,
+    "temporal_flickering": 99.22,
+    "motion_smoothness": 98.16,
+    "dynamic_degree": 61.02,
+    "aesthetic_quality": 67.22,
+    "imaging_quality": 71.75,
+    "object_class": 94.06,
+    "multiple_objects": 82.1,
+    "human_action": 96.4,
+    "color": 87.43,
+    "spatial_relationship": 78.39,
+    "scene": 56.8,
+    "appearance_style": 20.39,
+    "temporal_style": 23.64,
+    "overall_consistency": 26.12
+   }
+  },
+  {
+   "model": "CausVid",
+   "scores": {
+    "subject_consistency": 98.09,
+    "background_consistency": 97.41,
+    "temporal_flickering": 96.89,
+    "motion_smoothness": 97.81,
+    "dynamic_degree": 80.6,
+    "aesthetic_quality": 64.7,
+    "imaging_quality": 69.67,
+    "object_class": 92.8,
+    "multiple_objects": 71.68,
+    "human_action": 99.8,
+    "color": 80.34,
+    "spatial_relationship": 64.77,
+    "scene": 55.84,
+    "appearance_style": 24.18,
+    "temporal_style": 25.29,
+    "overall_consistency": 27.53
+   }
+  },
+  {
+   "model": "Wan2.1-T2V-14B",
+   "scores": {
+    "subject_consistency": 97.52,
+    "background_consistency": 98.09,
+    "temporal_flickering": 99.46,
+    "motion_smoothness": 98.3,
+    "dynamic_degree": 65.46,
+    "aesthetic_quality": 66.07,
+    "imaging_quality": 69.43,
+    "object_class": 86.28,
+    "multiple_objects": 69.58,
+    "human_action": 95.4,
+    "color": 88.59,
+    "spatial_relationship": 75.39,
+    "scene": 45.75,
+    "appearance_style": 22.64,
+    "temporal_style": 23.19,
+    "overall_consistency": 25.91
+   }
+  },
+  {
+   "model": "Luma",
+   "scores": {
+    "subject_consistency": 97.33,
+    "background_consistency": 97.43,
+    "temporal_flickering": 98.64,
+    "motion_smoothness": 99.35,
+    "dynamic_degree": 44.26,
+    "aesthetic_quality": 65.51,
+    "imaging_quality": 66.55,
+    "object_class": 94.95,
+    "multiple_objects": 82.63,
+    "human_action": 96.4,
+    "color": 92.33,
+    "spatial_relationship": 83.67,
+    "scene": 58.98,
+    "appearance_style": 24.66,
+    "temporal_style": 26.29,
+    "overall_consistency": 28.13
+   }
+  },
+  {
+   "model": "Hunyuan Video (2025-05-22)",
+   "scores": {
+    "subject_consistency": 97.22,
+    "background_consistency": 97.6,
+    "temporal_flickering": 99.39,
+    "motion_smoothness": 99.05,
+    "dynamic_degree": 71.94,
+    "aesthetic_quality": 60.28,
+    "imaging_quality": 67.24,
+    "object_class": 83.48,
+    "multiple_objects": 66.71,
+    "human_action": 94.4,
+    "color": 89.79,
+    "spatial_relationship": 72.13,
+    "scene": 54.46,
+    "appearance_style": 22.21,
+    "temporal_style": 24.52,
+    "overall_consistency": 26.95
+   }
+  },
+  {
+   "model": "EasyAnimateV5.1",
+   "scores": {
+    "subject_consistency": 98.0,
+    "background_consistency": 97.41,
+    "temporal_flickering": 99.19,
+    "motion_smoothness": 98.02,
+    "dynamic_degree": 57.15,
+    "aesthetic_quality": 69.48,
+    "imaging_quality": 68.61,
+    "object_class": 89.57,
+    "multiple_objects": 66.85,
+    "human_action": 95.6,
+    "color": 77.86,
+    "spatial_relationship": 76.11,
+    "scene": 54.31,
+    "appearance_style": 23.06,
+    "temporal_style": 24.61,
+    "overall_consistency": 26.47
+   }
+  },
+  {
+   "model": "MiniMax-Video-01",
+   "scores": {
+    "subject_consistency": 97.51,
+    "background_consistency": 97.05,
+    "temporal_flickering": 99.1,
+    "motion_smoothness": 99.22,
+    "dynamic_degree": 64.91,
+    "aesthetic_quality": 63.03,
+    "imaging_quality": 67.17,
+    "object_class": 87.83,
+    "multiple_objects": 76.04,
+    "human_action": 92.4,
+    "color": 90.36,
+    "spatial_relationship": 75.5,
+    "scene": 50.68,
+    "appearance_style": 20.06,
+    "temporal_style": 25.63,
+    "overall_consistency": 27.1
+   }
+  },
+  {
+   "model": "Kling 1.6",
+   "scores": {
+    "subject_consistency": 97.4,
+    "background_consistency": 96.84,
+    "temporal_flickering": 98.64,
+    "motion_smoothness": 99.13,
+    "dynamic_degree": 62.22,
+    "aesthetic_quality": 64.81,
+    "imaging_quality": 69.7,
+    "object_class": 93.34,
+    "multiple_objects": 63.99,
+    "human_action": 96.2,
+    "color": 81.26,
+    "spatial_relationship": 79.08,
+    "scene": 55.57,
+    "appearance_style": 20.75,
+    "temporal_style": 24.51,
+    "overall_consistency": 26.04
+   }
+  },
+  {
+   "model": "STIV (Apple)",
+   "scores": {
+    "subject_consistency": 95.94,
+    "background_consistency": 96.63,
+    "temporal_flickering": 99.24,
+    "motion_smoothness": 99.44,
+    "dynamic_degree": 68.33,
+    "aesthetic_quality": 64.03,
+    "imaging_quality": 65.43,
+    "object_class": 91.74,
+    "multiple_objects": 64.62,
+    "human_action": 95.6,
+    "color": 89.33,
+    "spatial_relationship": 52.76,
+    "scene": 55.03,
+    "appearance_style": 24.3,
+    "temporal_style": 26.71,
+    "overall_consistency": 28.65
+   }
+  },
+  {
+   "model": "Wan2.1-T2V-1.3B (2025-05-03)",
+   "scores": {
+    "subject_consistency": 97.56,
+    "background_consistency": 97.93,
+    "temporal_flickering": 99.55,
+    "motion_smoothness": 98.52,
+    "dynamic_degree": 65.19,
+    "aesthetic_quality": 65.46,
+    "imaging_quality": 67.01,
+    "object_class": 88.81,
+    "multiple_objects": 74.83,
+    "human_action": 94.0,
+    "color": 89.2,
+    "spatial_relationship": 73.04,
+    "scene": 41.96,
+    "appearance_style": 21.81,
+    "temporal_style": 23.13,
+    "overall_consistency": 25.5
+   }
+  },
+  {
+   "model": "AccVideo",
+   "scores": {
+    "subject_consistency": 94.47,
+    "background_consistency": 97.43,
+    "temporal_flickering": 99.19,
+    "motion_smoothness": 98.79,
+    "dynamic_degree": 75.0,
+    "aesthetic_quality": 62.08,
+    "imaging_quality": 65.65,
+    "object_class": 92.99,
+    "multiple_objects": 67.39,
+    "human_action": 95.6,
+    "color": 94.11,
+    "spatial_relationship": 75.73,
+    "scene": 55.32,
+    "appearance_style": 19.88,
+    "temporal_style": 23.71,
+    "overall_consistency": 27.21
+   }
+  },
+  {
+   "model": "HunyuanVideo (Open-Source Version)",
+   "scores": {
+    "subject_consistency": 97.37,
+    "background_consistency": 97.76,
+    "temporal_flickering": 99.44,
+    "motion_smoothness": 98.99,
+    "dynamic_degree": 70.83,
+    "aesthetic_quality": 60.36,
+    "imaging_quality": 67.56,
+    "object_class": 86.1,
+    "multiple_objects": 68.55,
+    "human_action": 94.4,
+    "color": 91.6,
+    "spatial_relationship": 68.68,
+    "scene": 53.88,
+    "appearance_style": 19.8,
+    "temporal_style": 23.89,
+    "overall_consistency": 26.44
+   }
+  },
+  {
+   "model": "Wan2.2-T2V-A14B (w/o prompt-optimized)",
+   "scores": {
+    "subject_consistency": 97.46,
+    "background_consistency": 96.67,
+    "temporal_flickering": 98.92,
+    "motion_smoothness": 97.93,
+    "dynamic_degree": 68.24,
+    "aesthetic_quality": 63.52,
+    "imaging_quality": 71.69,
+    "object_class": 85.04,
+    "multiple_objects": 74.61,
+    "human_action": 83.4,
+    "color": 88.93,
+    "spatial_relationship": 80.22,
+    "scene": 34.38,
+    "appearance_style": 20.27,
+    "temporal_style": 23.13,
+    "overall_consistency": 24.68
+   }
+  },
+  {
+   "model": "Gen-3 (2024-07)",
+   "scores": {
+    "subject_consistency": 97.1,
+    "background_consistency": 96.62,
+    "temporal_flickering": 98.61,
+    "motion_smoothness": 99.23,
+    "dynamic_degree": 60.14,
+    "aesthetic_quality": 63.34,
+    "imaging_quality": 66.82,
+    "object_class": 87.81,
+    "multiple_objects": 53.64,
+    "human_action": 96.4,
+    "color": 80.9,
+    "spatial_relationship": 65.09,
+    "scene": 54.57,
+    "appearance_style": 24.31,
+    "temporal_style": 24.71,
+    "overall_consistency": 26.69
+   }
+  },
+  {
+   "model": "Vchitect-2.0 (VEnhancer)",
+   "scores": {
+    "subject_consistency": 96.83,
+    "background_consistency": 96.66,
+    "temporal_flickering": 98.57,
+    "motion_smoothness": 98.98,
+    "dynamic_degree": 63.89,
+    "aesthetic_quality": 60.41,
+    "imaging_quality": 65.35,
+    "object_class": 86.61,
+    "multiple_objects": 68.84,
+    "human_action": 97.2,
+    "color": 87.04,
+    "spatial_relationship": 57.55,
+    "scene": 56.57,
+    "appearance_style": 23.73,
+    "temporal_style": 25.01,
+    "overall_consistency": 27.57
+   }
+  },
+  {
+   "model": "CogVideoX1.5-5B (5s SAT prompt-optimized)",
+   "scores": {
+    "subject_consistency": 96.87,
+    "background_consistency": 97.35,
+    "temporal_flickering": 98.88,
+    "motion_smoothness": 98.31,
+    "dynamic_degree": 50.93,
+    "aesthetic_quality": 62.79,
+    "imaging_quality": 65.02,
+    "object_class": 87.47,
+    "multiple_objects": 69.65,
+    "human_action": 97.2,
+    "color": 87.55,
+    "spatial_relationship": 80.25,
+    "scene": 52.91,
+    "appearance_style": 24.89,
+    "temporal_style": 25.19,
+    "overall_consistency": 27.3
+   }
+  },
+  {
+   "model": "CogVideoX1.5-5B",
+   "scores": {
+    "subject_consistency": 96.56,
+    "background_consistency": 96.81,
+    "temporal_flickering": 98.53,
+    "motion_smoothness": 98.15,
+    "dynamic_degree": 56.16,
+    "aesthetic_quality": 62.07,
+    "imaging_quality": 65.34,
+    "object_class": 83.42,
+    "multiple_objects": 67.28,
+    "human_action": 97.6,
+    "color": 88.4,
+    "spatial_relationship": 79.43,
+    "scene": 53.28,
+    "appearance_style": 24.68,
+    "temporal_style": 25.42,
+    "overall_consistency": 27.42
+   }
+  },
+  {
+   "model": "Jimeng",
+   "scores": {
+    "subject_consistency": 97.25,
+    "background_consistency": 98.39,
+    "temporal_flickering": 99.03,
+    "motion_smoothness": 98.09,
+    "dynamic_degree": 38.43,
+    "aesthetic_quality": 68.8,
+    "imaging_quality": 67.09,
+    "object_class": 89.62,
+    "multiple_objects": 69.08,
+    "human_action": 90.1,
+    "color": 89.05,
+    "spatial_relationship": 77.45,
+    "scene": 44.94,
+    "appearance_style": 22.27,
+    "temporal_style": 24.7,
+    "overall_consistency": 27.1
+   }
+  },
+  {
+   "model": "RepVideo",
+   "scores": {
+    "subject_consistency": 96.25,
+    "background_consistency": 96.56,
+    "temporal_flickering": 99.16,
+    "motion_smoothness": 98.13,
+    "dynamic_degree": 57.78,
+    "aesthetic_quality": 62.4,
+    "imaging_quality": 63.16,
+    "object_class": 87.83,
+    "multiple_objects": 71.18,
+    "human_action": 98.0,
+    "color": 82.51,
+    "spatial_relationship": 74.74,
+    "scene": 52.96,
+    "appearance_style": 25.12,
+    "temporal_style": 25.31,
+    "overall_consistency": 26.96
+   }
+  },
+  {
+   "model": "CogVideoX-5B (Diffusers)",
+   "scores": {
+    "subject_consistency": 96.45,
+    "background_consistency": 96.71,
+    "temporal_flickering": 98.97,
+    "motion_smoothness": 97.2,
+    "dynamic_degree": 69.51,
+    "aesthetic_quality": 61.88,
+    "imaging_quality": 63.33,
+    "object_class": 85.07,
+    "multiple_objects": 63.94,
+    "human_action": 98.6,
+    "color": 83.03,
+    "spatial_relationship": 68.91,
+    "scene": 51.96,
+    "appearance_style": 24.98,
+    "temporal_style": 25.42,
+    "overall_consistency": 27.65
+   }
+  },
+  {
+   "model": "Vidu",
+   "scores": {
+    "subject_consistency": 94.63,
+    "background_consistency": 96.55,
+    "temporal_flickering": 99.08,
+    "motion_smoothness": 97.71,
+    "dynamic_degree": 82.64,
+    "aesthetic_quality": 60.87,
+    "imaging_quality": 63.32,
+    "object_class": 88.43,
+    "multiple_objects": 61.68,
+    "human_action": 97.4,
+    "color": 83.24,
+    "spatial_relationship": 66.18,
+    "scene": 46.07,
+    "appearance_style": 21.54,
+    "temporal_style": 23.79,
+    "overall_consistency": 26.47
+   }
+  },
+  {
+   "model": "Kling (2024-07 high-performance mode)",
+   "scores": {
+    "subject_consistency": 98.33,
+    "background_consistency": 97.6,
+    "temporal_flickering": 99.3,
+    "motion_smoothness": 99.4,
+    "dynamic_degree": 46.94,
+    "aesthetic_quality": 61.21,
+    "imaging_quality": 65.62,
+    "object_class": 87.24,
+    "multiple_objects": 68.05,
+    "human_action": 93.4,
+    "color": 89.9,
+    "spatial_relationship": 73.03,
+    "scene": 50.86,
+    "appearance_style": 19.62,
+    "temporal_style": 24.17,
+    "overall_consistency": 26.42
+   }
+  },
+  {
+   "model": "Step-Video-T2V",
+   "scores": {
+    "subject_consistency": 98.05,
+    "background_consistency": 97.67,
+    "temporal_flickering": 99.4,
+    "motion_smoothness": 99.08,
+    "dynamic_degree": 53.06,
+    "aesthetic_quality": 61.23,
+    "imaging_quality": 70.63,
+    "object_class": 80.56,
+    "multiple_objects": 50.55,
+    "human_action": 94.0,
+    "color": 88.25,
+    "spatial_relationship": 71.47,
+    "scene": 24.38,
+    "appearance_style": 23.17,
+    "temporal_style": 26.01,
+    "overall_consistency": 27.12
+   }
+  },
+  {
+   "model": "MAGI-T2V-24B-distill",
+   "scores": {
+    "subject_consistency": 97.26,
+    "background_consistency": 97.67,
+    "temporal_flickering": 99.68,
+    "motion_smoothness": 98.84,
+    "dynamic_degree": 72.5,
+    "aesthetic_quality": 59.33,
+    "imaging_quality": 65.27,
+    "object_class": 84.1,
+    "multiple_objects": 50.61,
+    "human_action": 88.2,
+    "color": 87.54,
+    "spatial_relationship": 72.95,
+    "scene": 28.91,
+    "appearance_style": 21.69,
+    "temporal_style": 24.24,
+    "overall_consistency": 26.31
+   }
+  },
+  {
+   "model": "Open-Sora-2.0",
+   "scores": {
+    "subject_consistency": 98.75,
+    "background_consistency": 98.0,
+    "temporal_flickering": 99.4,
+    "motion_smoothness": 99.49,
+    "dynamic_degree": 20.74,
+    "aesthetic_quality": 64.33,
+    "imaging_quality": 65.62,
+    "object_class": 94.5,
+    "multiple_objects": 77.72,
+    "human_action": 95.4,
+    "color": 85.98,
+    "spatial_relationship": 76.18,
+    "scene": 52.71,
+    "appearance_style": 22.98,
+    "temporal_style": 25.91,
+    "overall_consistency": 27.57
+   }
+  },
+  {
+   "model": "CogVideoX-5B (SAT prompt-optimized)",
+   "scores": {
+    "subject_consistency": 96.23,
+    "background_consistency": 96.52,
+    "temporal_flickering": 98.66,
+    "motion_smoothness": 96.92,
+    "dynamic_degree": 70.97,
+    "aesthetic_quality": 61.98,
+    "imaging_quality": 62.9,
+    "object_class": 85.23,
+    "multiple_objects": 62.11,
+    "human_action": 99.4,
+    "color": 82.81,
+    "spatial_relationship": 66.35,
+    "scene": 53.2,
+    "appearance_style": 24.91,
+    "temporal_style": 25.38,
+    "overall_consistency": 27.59
+   }
+  },
+  {
+   "model": "Vchitect-2.0-2B",
+   "scores": {
+    "subject_consistency": 96.42,
+    "background_consistency": 96.53,
+    "temporal_flickering": 98.45,
+    "motion_smoothness": 97.76,
+    "dynamic_degree": 58.33,
+    "aesthetic_quality": 61.47,
+    "imaging_quality": 65.6,
+    "object_class": 87.81,
+    "multiple_objects": 69.35,
+    "human_action": 97.0,
+    "color": 86.87,
+    "spatial_relationship": 54.64,
+    "scene": 57.51,
+    "appearance_style": 24.93,
+    "temporal_style": 25.56,
+    "overall_consistency": 28.01
+   }
+  },
+  {
+   "model": "CogVideoX-2B (Diffusers)",
+   "scores": {
+    "subject_consistency": 96.52,
+    "background_consistency": 96.39,
+    "temporal_flickering": 98.85,
+    "motion_smoothness": 97.51,
+    "dynamic_degree": 64.79,
+    "aesthetic_quality": 61.07,
+    "imaging_quality": 62.37,
+    "object_class": 86.48,
+    "multiple_objects": 66.59,
+    "human_action": 97.8,
+    "color": 83.01,
+    "spatial_relationship": 74.27,
+    "scene": 50.04,
+    "appearance_style": 24.94,
+    "temporal_style": 25.08,
+    "overall_consistency": 27.33
+   }
+  },
+  {
+   "model": "CogVideoX-2B (SAT prompt-optimized)",
+   "scores": {
+    "subject_consistency": 96.78,
+    "background_consistency": 96.63,
+    "temporal_flickering": 98.89,
+    "motion_smoothness": 97.73,
+    "dynamic_degree": 59.86,
+    "aesthetic_quality": 60.82,
+    "imaging_quality": 61.68,
+    "object_class": 83.37,
+    "multiple_objects": 62.63,
+    "human_action": 98.0,
+    "color": 79.41,
+    "spatial_relationship": 69.9,
+    "scene": 51.14,
+    "appearance_style": 24.8,
+    "temporal_style": 24.36,
+    "overall_consistency": 26.66
+   }
+  },
+  {
+   "model": "Pika-1.0 (2024-06)",
+   "scores": {
+    "subject_consistency": 96.94,
+    "background_consistency": 97.36,
+    "temporal_flickering": 99.74,
+    "motion_smoothness": 99.5,
+    "dynamic_degree": 47.5,
+    "aesthetic_quality": 62.04,
+    "imaging_quality": 61.87,
+    "object_class": 88.72,
+    "multiple_objects": 43.08,
+    "human_action": 86.2,
+    "color": 90.57,
+    "spatial_relationship": 61.03,
+    "scene": 49.83,
+    "appearance_style": 22.26,
+    "temporal_style": 24.22,
+    "overall_consistency": 25.94
+   }
+  },
+  {
+   "model": "Gen-2 (2023-12)",
+   "scores": {
+    "subject_consistency": 97.61,
+    "background_consistency": 97.61,
+    "temporal_flickering": 99.56,
+    "motion_smoothness": 99.58,
+    "dynamic_degree": 18.89,
+    "aesthetic_quality": 66.96,
+    "imaging_quality": 67.42,
+    "object_class": 90.92,
+    "multiple_objects": 55.47,
+    "human_action": 89.2,
+    "color": 89.49,
+    "spatial_relationship": 66.91,
+    "scene": 48.91,
+    "appearance_style": 19.34,
+    "temporal_style": 24.12,
+    "overall_consistency": 26.17
+   }
+  },
+  {
+   "model": "VideoCrafter-2.0",
+   "scores": {
+    "subject_consistency": 96.85,
+    "background_consistency": 98.22,
+    "temporal_flickering": 98.41,
+    "motion_smoothness": 97.73,
+    "dynamic_degree": 42.5,
+    "aesthetic_quality": 63.13,
+    "imaging_quality": 67.22,
+    "object_class": 92.55,
+    "multiple_objects": 40.66,
+    "human_action": 95.0,
+    "color": 92.92,
+    "spatial_relationship": 35.86,
+    "scene": 55.29,
+    "appearance_style": 25.13,
+    "temporal_style": 25.84,
+    "overall_consistency": 28.23
+   }
+  },
+  {
+   "model": "Pika Beta (2023-12)",
+   "scores": {
+    "subject_consistency": 96.76,
+    "background_consistency": 98.95,
+    "temporal_flickering": 99.77,
+    "motion_smoothness": 99.51,
+    "dynamic_degree": 37.22,
+    "aesthetic_quality": 63.15,
+    "imaging_quality": 62.33,
+    "object_class": 87.45,
+    "multiple_objects": 46.69,
+    "human_action": 88.0,
+    "color": 85.31,
+    "spatial_relationship": 65.65,
+    "scene": 44.8,
+    "appearance_style": 21.89,
+    "temporal_style": 24.44,
+    "overall_consistency": 25.47
+   }
+  },
+  {
+   "model": "AnimateDiff-V2",
+   "scores": {
+    "subject_consistency": 95.3,
+    "background_consistency": 97.68,
+    "temporal_flickering": 98.75,
+    "motion_smoothness": 97.76,
+    "dynamic_degree": 40.83,
+    "aesthetic_quality": 67.16,
+    "imaging_quality": 70.1,
+    "object_class": 90.9,
+    "multiple_objects": 36.88,
+    "human_action": 92.6,
+    "color": 87.47,
+    "spatial_relationship": 34.6,
+    "scene": 50.19,
+    "appearance_style": 22.42,
+    "temporal_style": 26.03,
+    "overall_consistency": 27.04
+   }
+  },
+  {
+   "model": "Mochi-1",
+   "scores": {
+    "subject_consistency": 96.99,
+    "background_consistency": 97.28,
+    "temporal_flickering": 99.4,
+    "motion_smoothness": 99.02,
+    "dynamic_degree": 61.85,
+    "aesthetic_quality": 56.94,
+    "imaging_quality": 60.64,
+    "object_class": 86.51,
+    "multiple_objects": 50.47,
+    "human_action": 94.6,
+    "color": 79.73,
+    "spatial_relationship": 69.24,
+    "scene": 36.99,
+    "appearance_style": 20.33,
+    "temporal_style": 23.65,
+    "overall_consistency": 25.15
+   }
+  },
+  {
+   "model": "LTX-Video (5s 768×512)",
+   "scores": {
+    "subject_consistency": 96.56,
+    "background_consistency": 97.2,
+    "temporal_flickering": 99.34,
+    "motion_smoothness": 98.96,
+    "dynamic_degree": 54.35,
+    "aesthetic_quality": 59.81,
+    "imaging_quality": 60.28,
+    "object_class": 83.45,
+    "multiple_objects": 45.43,
+    "human_action": 92.8,
+    "color": 81.45,
+    "spatial_relationship": 65.43,
+    "scene": 51.07,
+    "appearance_style": 21.47,
+    "temporal_style": 22.62,
+    "overall_consistency": 25.19
+   }
+  },
+  {
+   "model": "OpenSora V1.2 (8s)",
+   "scores": {
+    "subject_consistency": 96.75,
+    "background_consistency": 97.61,
+    "temporal_flickering": 99.53,
+    "motion_smoothness": 98.5,
+    "dynamic_degree": 42.39,
+    "aesthetic_quality": 56.85,
+    "imaging_quality": 63.34,
+    "object_class": 82.22,
+    "multiple_objects": 51.83,
+    "human_action": 91.2,
+    "color": 90.08,
+    "spatial_relationship": 68.56,
+    "scene": 42.44,
+    "appearance_style": 23.95,
+    "temporal_style": 24.54,
+    "overall_consistency": 26.85
+   }
+  },
+  {
+   "model": "VideoCrafter-1.0",
+   "scores": {
+    "subject_consistency": 95.1,
+    "background_consistency": 98.04,
+    "temporal_flickering": 98.93,
+    "motion_smoothness": 95.67,
+    "dynamic_degree": 55.0,
+    "aesthetic_quality": 62.67,
+    "imaging_quality": 65.46,
+    "object_class": 78.18,
+    "multiple_objects": 45.66,
+    "human_action": 91.6,
+    "color": 93.32,
+    "spatial_relationship": 58.86,
+    "scene": 43.75,
+    "appearance_style": 24.41,
+    "temporal_style": 25.54,
+    "overall_consistency": 26.76
+   }
+  },
+  {
+   "model": "AnimateLCM",
+   "scores": {
+    "subject_consistency": 95.76,
+    "background_consistency": 96.86,
+    "temporal_flickering": 98.52,
+    "motion_smoothness": 98.16,
+    "dynamic_degree": 40.56,
+    "aesthetic_quality": 67.01,
+    "imaging_quality": 66.74,
+    "object_class": 91.41,
+    "multiple_objects": 29.76,
+    "human_action": 91.0,
+    "color": 84.24,
+    "spatial_relationship": 37.14,
+    "scene": 50.36,
+    "appearance_style": 20.97,
+    "temporal_style": 25.16,
+    "overall_consistency": 26.07
+   }
+  },
+  {
+   "model": "LTX-2 (Diffusers) (w/o prompt-optimized)",
+   "scores": {
+    "subject_consistency": 97.1,
+    "background_consistency": 97.52,
+    "temporal_flickering": 98.42,
+    "motion_smoothness": 98.6,
+    "dynamic_degree": 67.22,
+    "aesthetic_quality": 60.55,
+    "imaging_quality": 67.48,
+    "object_class": 58.02,
+    "multiple_objects": 45.04,
+    "human_action": 76.2,
+    "color": 91.35,
+    "spatial_relationship": 58.8,
+    "scene": 15.9,
+    "appearance_style": 20.79,
+    "temporal_style": 21.36,
+    "overall_consistency": 22.9
+   }
+  },
+  {
+   "model": "Show-1",
+   "scores": {
+    "subject_consistency": 95.53,
+    "background_consistency": 98.02,
+    "temporal_flickering": 99.12,
+    "motion_smoothness": 98.24,
+    "dynamic_degree": 44.44,
+    "aesthetic_quality": 57.35,
+    "imaging_quality": 58.66,
+    "object_class": 93.07,
+    "multiple_objects": 45.47,
+    "human_action": 95.6,
+    "color": 86.35,
+    "spatial_relationship": 53.5,
+    "scene": 47.03,
+    "appearance_style": 23.06,
+    "temporal_style": 25.28,
+    "overall_consistency": 27.46
+   }
+  },
+  {
+   "model": "OpenSoraPlan V1.1",
+   "scores": {
+    "subject_consistency": 95.73,
+    "background_consistency": 96.73,
+    "temporal_flickering": 99.03,
+    "motion_smoothness": 98.28,
+    "dynamic_degree": 47.72,
+    "aesthetic_quality": 56.85,
+    "imaging_quality": 62.28,
+    "object_class": 76.3,
+    "multiple_objects": 40.35,
+    "human_action": 86.8,
+    "color": 89.19,
+    "spatial_relationship": 53.11,
+    "scene": 27.17,
+    "appearance_style": 22.9,
+    "temporal_style": 23.87,
+    "overall_consistency": 26.52
+   }
+  },
+  {
+   "model": "MAGI-T2V-4.5B-distill",
+   "scores": {
+    "subject_consistency": 97.24,
+    "background_consistency": 98.21,
+    "temporal_flickering": 99.71,
+    "motion_smoothness": 99.48,
+    "dynamic_degree": 20.28,
+    "aesthetic_quality": 62.42,
+    "imaging_quality": 61.16,
+    "object_class": 82.37,
+    "multiple_objects": 35.08,
+    "human_action": 84.2,
+    "color": 87.07,
+    "spatial_relationship": 57.76,
+    "scene": 26.28,
+    "appearance_style": 22.62,
+    "temporal_style": 23.03,
+    "overall_consistency": 25.56
+   }
+  },
+  {
+   "model": "AnimateDiff-V1",
+   "scores": {
+    "subject_consistency": 96.74,
+    "background_consistency": 96.66,
+    "temporal_flickering": 97.92,
+    "motion_smoothness": 98.11,
+    "dynamic_degree": 15.0,
+    "aesthetic_quality": 63.08,
+    "imaging_quality": 70.58,
+    "object_class": 85.03,
+    "multiple_objects": 38.31,
+    "human_action": 82.2,
+    "color": 83.91,
+    "spatial_relationship": 44.28,
+    "scene": 41.4,
+    "appearance_style": 21.38,
+    "temporal_style": 24.53,
+    "overall_consistency": 25.71
+   }
+  },
+  {
+   "model": "HiGen",
+   "scores": {
+    "subject_consistency": 90.07,
+    "background_consistency": 93.99,
+    "temporal_flickering": 93.24,
+    "motion_smoothness": 96.69,
+    "dynamic_degree": 99.17,
+    "aesthetic_quality": 57.3,
+    "imaging_quality": 63.92,
+    "object_class": 86.06,
+    "multiple_objects": 22.39,
+    "human_action": 86.2,
+    "color": 86.22,
+    "spatial_relationship": 22.43,
+    "scene": 44.88,
+    "appearance_style": 24.54,
+    "temporal_style": 25.14,
+    "overall_consistency": 27.14
+   }
+  },
+  {
+   "model": "Latte-1",
+   "scores": {
+    "subject_consistency": 88.88,
+    "background_consistency": 95.4,
+    "temporal_flickering": 98.89,
+    "motion_smoothness": 94.63,
+    "dynamic_degree": 68.89,
+    "aesthetic_quality": 61.59,
+    "imaging_quality": 61.92,
+    "object_class": 86.53,
+    "multiple_objects": 34.53,
+    "human_action": 90.0,
+    "color": 85.31,
+    "spatial_relationship": 41.53,
+    "scene": 36.26,
+    "appearance_style": 23.74,
+    "temporal_style": 24.76,
+    "overall_consistency": 27.33
+   }
+  },
+  {
+   "model": "OpenSoraPlan V1.3",
+   "scores": {
+    "subject_consistency": 97.79,
+    "background_consistency": 97.24,
+    "temporal_flickering": 99.2,
+    "motion_smoothness": 99.05,
+    "dynamic_degree": 30.28,
+    "aesthetic_quality": 60.42,
+    "imaging_quality": 56.21,
+    "object_class": 85.56,
+    "multiple_objects": 43.58,
+    "human_action": 86.8,
+    "color": 79.3,
+    "spatial_relationship": 51.61,
+    "scene": 36.73,
+    "appearance_style": 20.03,
+    "temporal_style": 22.47,
+    "overall_consistency": 24.47
+   }
+  },
+  {
+   "model": "LaVie-Interpolation",
+   "scores": {
+    "subject_consistency": 92.0,
+    "background_consistency": 97.33,
+    "temporal_flickering": 98.77,
+    "motion_smoothness": 97.82,
+    "dynamic_degree": 46.11,
+    "aesthetic_quality": 54.0,
+    "imaging_quality": 59.78,
+    "object_class": 90.68,
+    "multiple_objects": 30.93,
+    "human_action": 95.8,
+    "color": 85.69,
+    "spatial_relationship": 30.06,
+    "scene": 52.62,
+    "appearance_style": 23.53,
+    "temporal_style": 26.01,
+    "overall_consistency": 26.42
+   }
+  },
+  {
+   "model": "LaVie",
+   "scores": {
+    "subject_consistency": 91.41,
+    "background_consistency": 97.47,
+    "temporal_flickering": 98.3,
+    "motion_smoothness": 96.38,
+    "dynamic_degree": 49.72,
+    "aesthetic_quality": 54.94,
+    "imaging_quality": 61.9,
+    "object_class": 91.82,
+    "multiple_objects": 33.32,
+    "human_action": 96.8,
+    "color": 86.39,
+    "spatial_relationship": 34.09,
+    "scene": 52.69,
+    "appearance_style": 23.56,
+    "temporal_style": 25.93,
+    "overall_consistency": 26.41
+   }
+  },
+  {
+   "model": "InstructVideo (ModelScope)",
+   "scores": {
+    "subject_consistency": 95.3,
+    "background_consistency": 96.97,
+    "temporal_flickering": 98.19,
+    "motion_smoothness": 96.62,
+    "dynamic_degree": 69.72,
+    "aesthetic_quality": 52.55,
+    "imaging_quality": 68.01,
+    "object_class": 73.26,
+    "multiple_objects": 21.57,
+    "human_action": 85.2,
+    "color": 77.14,
+    "spatial_relationship": 43.49,
+    "scene": 22.21,
+    "appearance_style": 20.16,
+    "temporal_style": 21.26,
+    "overall_consistency": 19.91
+   }
+  },
+  {
+   "model": "OpenSoraPlan V1.2",
+   "scores": {
+    "subject_consistency": 97.27,
+    "background_consistency": 96.24,
+    "temporal_flickering": 99.12,
+    "motion_smoothness": 99.17,
+    "dynamic_degree": 35.28,
+    "aesthetic_quality": 59.1,
+    "imaging_quality": 65.73,
+    "object_class": 61.53,
+    "multiple_objects": 24.91,
+    "human_action": 58.2,
+    "color": 90.9,
+    "spatial_relationship": 49.64,
+    "scene": 17.28,
+    "appearance_style": 20.04,
+    "temporal_style": 19.14,
+    "overall_consistency": 20.39
+   }
+  },
+  {
+   "model": "Open-Sora",
+   "scores": {
+    "subject_consistency": 92.09,
+    "background_consistency": 97.39,
+    "temporal_flickering": 98.41,
+    "motion_smoothness": 95.61,
+    "dynamic_degree": 48.61,
+    "aesthetic_quality": 57.76,
+    "imaging_quality": 61.51,
+    "object_class": 74.98,
+    "multiple_objects": 33.64,
+    "human_action": 85.0,
+    "color": 78.15,
+    "spatial_relationship": 43.95,
+    "scene": 37.33,
+    "appearance_style": 21.58,
+    "temporal_style": 25.46,
+    "overall_consistency": 26.18
+   }
+  },
+  {
+   "model": "ModelScope",
+   "scores": {
+    "subject_consistency": 89.87,
+    "background_consistency": 95.29,
+    "temporal_flickering": 98.28,
+    "motion_smoothness": 95.79,
+    "dynamic_degree": 66.39,
+    "aesthetic_quality": 52.06,
+    "imaging_quality": 58.57,
+    "object_class": 82.25,
+    "multiple_objects": 38.98,
+    "human_action": 92.4,
+    "color": 81.72,
+    "spatial_relationship": 33.68,
+    "scene": 39.26,
+    "appearance_style": 23.39,
+    "temporal_style": 25.37,
+    "overall_consistency": 25.67
+   }
+  },
+  {
+   "model": "OpenSora V1.1",
+   "scores": {
+    "subject_consistency": 92.35,
+    "background_consistency": 97.52,
+    "temporal_flickering": 98.31,
+    "motion_smoothness": 92.78,
+    "dynamic_degree": 82.14,
+    "aesthetic_quality": 50.12,
+    "imaging_quality": 54.9,
+    "object_class": 86.76,
+    "multiple_objects": 40.97,
+    "human_action": 84.2,
+    "color": 74.56,
+    "spatial_relationship": 52.47,
+    "scene": 38.63,
+    "appearance_style": 23.5,
+    "temporal_style": 23.86,
+    "overall_consistency": 26.37
+   }
+  },
+  {
+   "model": "TF-T2V",
+   "scores": {
+    "subject_consistency": 95.63,
+    "background_consistency": 97.4,
+    "temporal_flickering": 98.79,
+    "motion_smoothness": 98.17,
+    "dynamic_degree": 36.94,
+    "aesthetic_quality": 54.38,
+    "imaging_quality": 64.78,
+    "object_class": 72.31,
+    "multiple_objects": 18.09,
+    "human_action": 79.0,
+    "color": 74.0,
+    "spatial_relationship": 21.55,
+    "scene": 35.87,
+    "appearance_style": 20.65,
+    "temporal_style": 23.68,
+    "overall_consistency": 23.42
+   }
+  },
+  {
+   "model": "VideoCrafter-0.9",
+   "scores": {
+    "subject_consistency": 86.24,
+    "background_consistency": 92.88,
+    "temporal_flickering": 97.6,
+    "motion_smoothness": 91.79,
+    "dynamic_degree": 89.72,
+    "aesthetic_quality": 44.41,
+    "imaging_quality": 57.22,
+    "object_class": 87.34,
+    "multiple_objects": 25.93,
+    "human_action": 93.0,
+    "color": 78.84,
+    "spatial_relationship": 36.74,
+    "scene": 43.36,
+    "appearance_style": 21.57,
+    "temporal_style": 25.42,
+    "overall_consistency": 25.21
+   }
+  },
+  {
+   "model": "Mira",
+   "scores": {
+    "subject_consistency": 96.23,
+    "background_consistency": 96.92,
+    "temporal_flickering": 98.29,
+    "motion_smoothness": 97.54,
+    "dynamic_degree": 60.33,
+    "aesthetic_quality": 42.51,
+    "imaging_quality": 60.16,
+    "object_class": 52.06,
+    "multiple_objects": 12.52,
+    "human_action": 63.8,
+    "color": 42.24,
+    "spatial_relationship": 27.83,
+    "scene": 16.34,
+    "appearance_style": 21.89,
+    "temporal_style": 18.77,
+    "overall_consistency": 18.72
+   }
+  },
+  {
+   "model": "CogVideo",
+   "scores": {
+    "subject_consistency": 92.19,
+    "background_consistency": 96.2,
+    "temporal_flickering": 97.64,
+    "motion_smoothness": 96.47,
+    "dynamic_degree": 42.22,
+    "aesthetic_quality": 38.18,
+    "imaging_quality": 41.03,
+    "object_class": 73.4,
+    "multiple_objects": 18.11,
+    "human_action": 78.2,
+    "color": 79.57,
+    "spatial_relationship": 18.24,
+    "scene": 28.24,
+    "appearance_style": 22.01,
+    "temporal_style": 7.8,
+    "overall_consistency": 7.7
+   }
+  }
+ ],
+ "top_total_model": "HiDream-O1-Video",
+ "metric_groups": [
+  [
+   "时间与画质",
+   "主体和背景一致性、帧间闪烁、运动平滑与幅度、美学和成像质量。"
+  ],
+  [
+   "内容与文本",
+   "物体、动作、颜色、空间、场景、外观与时间风格，以及整体语义一致性。"
+  ]
+ ]
+}

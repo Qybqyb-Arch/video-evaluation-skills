@@ -1,0 +1,2464 @@
+{
+  "items": [
+    {
+      "video_name": "00684.mp4",
+      "prompt": "Close up of grapes on a rotating table.",
+      "dimensions": [
+        "overall_consistency",
+        "aesthetic_quality",
+        "imaging_quality"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00685.mp4",
+      "prompt": "Turtle swimming in ocean.",
+      "dimensions": [
+        "overall_consistency",
+        "aesthetic_quality",
+        "imaging_quality"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00686.mp4",
+      "prompt": "A storm trooper vacuuming the beach.",
+      "dimensions": [
+        "overall_consistency",
+        "aesthetic_quality",
+        "imaging_quality"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00687.mp4",
+      "prompt": "A panda standing on a surfboard in the ocean in sunset.",
+      "dimensions": [
+        "overall_consistency",
+        "aesthetic_quality",
+        "imaging_quality"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00688.mp4",
+      "prompt": "An astronaut feeding ducks on a sunny afternoon, reflection from the water.",
+      "dimensions": [
+        "overall_consistency",
+        "aesthetic_quality",
+        "imaging_quality"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00689.mp4",
+      "prompt": "Two pandas discussing an academic paper.",
+      "dimensions": [
+        "overall_consistency",
+        "aesthetic_quality",
+        "imaging_quality"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00690.mp4",
+      "prompt": "Sunset time lapse at the beach with moving clouds and colors in the sky.",
+      "dimensions": [
+        "overall_consistency",
+        "aesthetic_quality",
+        "imaging_quality"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00691.mp4",
+      "prompt": "A fat rabbit wearing a purple robe walking through a fantasy landscape.",
+      "dimensions": [
+        "overall_consistency",
+        "aesthetic_quality",
+        "imaging_quality"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00692.mp4",
+      "prompt": "A koala bear playing piano in the forest.",
+      "dimensions": [
+        "overall_consistency",
+        "aesthetic_quality",
+        "imaging_quality"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00693.mp4",
+      "prompt": "An astronaut flying in space.",
+      "dimensions": [
+        "overall_consistency",
+        "aesthetic_quality",
+        "imaging_quality"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00694.mp4",
+      "prompt": "Fireworks.",
+      "dimensions": [
+        "overall_consistency",
+        "aesthetic_quality",
+        "imaging_quality"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00695.mp4",
+      "prompt": "An animated painting of fluffy white clouds moving in sky.",
+      "dimensions": [
+        "overall_consistency",
+        "aesthetic_quality",
+        "imaging_quality"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00696.mp4",
+      "prompt": "Flying through fantasy landscapes.",
+      "dimensions": [
+        "overall_consistency",
+        "aesthetic_quality",
+        "imaging_quality"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00697.mp4",
+      "prompt": "A bigfoot walking in the snowstorm.",
+      "dimensions": [
+        "overall_consistency",
+        "aesthetic_quality",
+        "imaging_quality"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00698.mp4",
+      "prompt": "A squirrel eating a burger.",
+      "dimensions": [
+        "overall_consistency",
+        "aesthetic_quality",
+        "imaging_quality"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00699.mp4",
+      "prompt": "A cat wearing sunglasses and working as a lifeguard at a pool.",
+      "dimensions": [
+        "overall_consistency",
+        "aesthetic_quality",
+        "imaging_quality"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00700.mp4",
+      "prompt": "Snow rocky mountains peaks canyon. snow blanketed rocky mountains surround and shadow deep canyons. the canyons twist and bend through the high elevated mountain peaks.",
+      "dimensions": [
+        "overall_consistency",
+        "aesthetic_quality",
+        "imaging_quality"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00701.mp4",
+      "prompt": "Splash of turquoise water in extreme slow motion, alpha channel included.",
+      "dimensions": [
+        "overall_consistency",
+        "aesthetic_quality",
+        "imaging_quality"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00702.mp4",
+      "prompt": "an ice cream is melting on the table.",
+      "dimensions": [
+        "overall_consistency",
+        "aesthetic_quality",
+        "imaging_quality"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00703.mp4",
+      "prompt": "a drone flying over a snowy forest.",
+      "dimensions": [
+        "overall_consistency",
+        "aesthetic_quality",
+        "imaging_quality"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00258.mp4",
+      "prompt": "a person swimming in ocean",
+      "dimensions": [
+        "subject_consistency",
+        "dynamic_degree",
+        "motion_smoothness"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00259.mp4",
+      "prompt": "a person giving a presentation to a room full of colleagues",
+      "dimensions": [
+        "subject_consistency",
+        "dynamic_degree",
+        "motion_smoothness"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00260.mp4",
+      "prompt": "a person washing the dishes",
+      "dimensions": [
+        "subject_consistency",
+        "dynamic_degree",
+        "motion_smoothness"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00261.mp4",
+      "prompt": "a person eating a burger",
+      "dimensions": [
+        "subject_consistency",
+        "dynamic_degree",
+        "motion_smoothness"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00262.mp4",
+      "prompt": "a person walking in the snowstorm",
+      "dimensions": [
+        "subject_consistency",
+        "dynamic_degree",
+        "motion_smoothness"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00263.mp4",
+      "prompt": "a person drinking coffee in a cafe",
+      "dimensions": [
+        "subject_consistency",
+        "dynamic_degree",
+        "motion_smoothness"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00264.mp4",
+      "prompt": "a person playing guitar",
+      "dimensions": [
+        "subject_consistency",
+        "dynamic_degree",
+        "motion_smoothness"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00265.mp4",
+      "prompt": "a bicycle leaning against a tree",
+      "dimensions": [
+        "subject_consistency",
+        "dynamic_degree",
+        "motion_smoothness"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00266.mp4",
+      "prompt": "a bicycle gliding through a snowy field",
+      "dimensions": [
+        "subject_consistency",
+        "dynamic_degree",
+        "motion_smoothness"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00267.mp4",
+      "prompt": "a bicycle slowing down to stop",
+      "dimensions": [
+        "subject_consistency",
+        "dynamic_degree",
+        "motion_smoothness"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00268.mp4",
+      "prompt": "a bicycle accelerating to gain speed",
+      "dimensions": [
+        "subject_consistency",
+        "dynamic_degree",
+        "motion_smoothness"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00269.mp4",
+      "prompt": "a car stuck in traffic during rush hour",
+      "dimensions": [
+        "subject_consistency",
+        "dynamic_degree",
+        "motion_smoothness"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00270.mp4",
+      "prompt": "a car turning a corner",
+      "dimensions": [
+        "subject_consistency",
+        "dynamic_degree",
+        "motion_smoothness"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00271.mp4",
+      "prompt": "a car slowing down to stop",
+      "dimensions": [
+        "subject_consistency",
+        "dynamic_degree",
+        "motion_smoothness"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00272.mp4",
+      "prompt": "a car accelerating to gain speed",
+      "dimensions": [
+        "subject_consistency",
+        "dynamic_degree",
+        "motion_smoothness"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00273.mp4",
+      "prompt": "a motorcycle cruising along a coastal highway",
+      "dimensions": [
+        "subject_consistency",
+        "dynamic_degree",
+        "motion_smoothness"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00274.mp4",
+      "prompt": "a motorcycle turning a corner",
+      "dimensions": [
+        "subject_consistency",
+        "dynamic_degree",
+        "motion_smoothness"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00275.mp4",
+      "prompt": "a motorcycle slowing down to stop",
+      "dimensions": [
+        "subject_consistency",
+        "dynamic_degree",
+        "motion_smoothness"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00276.mp4",
+      "prompt": "a motorcycle gliding through a snowy field",
+      "dimensions": [
+        "subject_consistency",
+        "dynamic_degree",
+        "motion_smoothness"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00277.mp4",
+      "prompt": "a motorcycle accelerating to gain speed",
+      "dimensions": [
+        "subject_consistency",
+        "dynamic_degree",
+        "motion_smoothness"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00775.mp4",
+      "prompt": "alley",
+      "dimensions": [
+        "scene",
+        "background_consistency"
+      ],
+      "aux_info": {
+        "scene": {
+          "scene": {
+            "scene": "alley"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00776.mp4",
+      "prompt": "amusement park",
+      "dimensions": [
+        "scene",
+        "background_consistency"
+      ],
+      "aux_info": {
+        "scene": {
+          "scene": {
+            "scene": "amusement park"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00777.mp4",
+      "prompt": "aquarium",
+      "dimensions": [
+        "scene",
+        "background_consistency"
+      ],
+      "aux_info": {
+        "scene": {
+          "scene": {
+            "scene": "aquarium"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00778.mp4",
+      "prompt": "arch",
+      "dimensions": [
+        "scene",
+        "background_consistency"
+      ],
+      "aux_info": {
+        "scene": {
+          "scene": {
+            "scene": "arch"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00779.mp4",
+      "prompt": "art gallery",
+      "dimensions": [
+        "scene",
+        "background_consistency"
+      ],
+      "aux_info": {
+        "scene": {
+          "scene": {
+            "scene": "art gallery"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00780.mp4",
+      "prompt": "bathroom",
+      "dimensions": [
+        "scene",
+        "background_consistency"
+      ],
+      "aux_info": {
+        "scene": {
+          "scene": {
+            "scene": "bathroom"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00781.mp4",
+      "prompt": "bakery shop",
+      "dimensions": [
+        "scene",
+        "background_consistency"
+      ],
+      "aux_info": {
+        "scene": {
+          "scene": {
+            "scene": "bakery shop"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00782.mp4",
+      "prompt": "ballroom",
+      "dimensions": [
+        "scene",
+        "background_consistency"
+      ],
+      "aux_info": {
+        "scene": {
+          "scene": {
+            "scene": "ballroom"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00783.mp4",
+      "prompt": "bar",
+      "dimensions": [
+        "scene",
+        "background_consistency"
+      ],
+      "aux_info": {
+        "scene": {
+          "scene": {
+            "scene": "bar"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00784.mp4",
+      "prompt": "barn",
+      "dimensions": [
+        "scene",
+        "background_consistency"
+      ],
+      "aux_info": {
+        "scene": {
+          "scene": {
+            "scene": "barn"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00785.mp4",
+      "prompt": "basement",
+      "dimensions": [
+        "scene",
+        "background_consistency"
+      ],
+      "aux_info": {
+        "scene": {
+          "scene": {
+            "scene": "basement"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00786.mp4",
+      "prompt": "beach",
+      "dimensions": [
+        "scene",
+        "background_consistency"
+      ],
+      "aux_info": {
+        "scene": {
+          "scene": {
+            "scene": "beach"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00787.mp4",
+      "prompt": "bedroom",
+      "dimensions": [
+        "scene",
+        "background_consistency"
+      ],
+      "aux_info": {
+        "scene": {
+          "scene": {
+            "scene": "bedroom"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00788.mp4",
+      "prompt": "bridge",
+      "dimensions": [
+        "scene",
+        "background_consistency"
+      ],
+      "aux_info": {
+        "scene": {
+          "scene": {
+            "scene": "bridge"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00789.mp4",
+      "prompt": "botanical garden",
+      "dimensions": [
+        "scene",
+        "background_consistency"
+      ],
+      "aux_info": {
+        "scene": {
+          "scene": {
+            "scene": "botanical garden"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00790.mp4",
+      "prompt": "cafeteria",
+      "dimensions": [
+        "scene",
+        "background_consistency"
+      ],
+      "aux_info": {
+        "scene": {
+          "scene": {
+            "scene": "cafeteria"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00791.mp4",
+      "prompt": "campsite",
+      "dimensions": [
+        "scene",
+        "background_consistency"
+      ],
+      "aux_info": {
+        "scene": {
+          "scene": {
+            "scene": "campsite"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00792.mp4",
+      "prompt": "campus",
+      "dimensions": [
+        "scene",
+        "background_consistency"
+      ],
+      "aux_info": {
+        "scene": {
+          "scene": {
+            "scene": "campus"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00793.mp4",
+      "prompt": "carrousel",
+      "dimensions": [
+        "scene",
+        "background_consistency"
+      ],
+      "aux_info": {
+        "scene": {
+          "scene": {
+            "scene": "carrousel"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00794.mp4",
+      "prompt": "castle",
+      "dimensions": [
+        "scene",
+        "background_consistency"
+      ],
+      "aux_info": {
+        "scene": {
+          "scene": {
+            "scene": "castle"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00494.mp4",
+      "prompt": "A beautiful coastal beach in spring, waves lapping on sand, Van Gogh style",
+      "dimensions": [
+        "appearance_style"
+      ],
+      "aux_info": {
+        "appearance_style": {
+          "appearance_style": "Van Gogh style"
+        }
+      }
+    },
+    {
+      "video_name": "00495.mp4",
+      "prompt": "A beautiful coastal beach in spring, waves lapping on sand, oil painting",
+      "dimensions": [
+        "appearance_style"
+      ],
+      "aux_info": {
+        "appearance_style": {
+          "appearance_style": "oil painting"
+        }
+      }
+    },
+    {
+      "video_name": "00496.mp4",
+      "prompt": "A beautiful coastal beach in spring, waves lapping on sand by Hokusai, in the style of Ukiyo",
+      "dimensions": [
+        "appearance_style"
+      ],
+      "aux_info": {
+        "appearance_style": {
+          "appearance_style": "by Hokusai, in the style of Ukiyo"
+        }
+      }
+    },
+    {
+      "video_name": "00497.mp4",
+      "prompt": "A beautiful coastal beach in spring, waves lapping on sand, black and white",
+      "dimensions": [
+        "appearance_style"
+      ],
+      "aux_info": {
+        "appearance_style": {
+          "appearance_style": "black and white"
+        }
+      }
+    },
+    {
+      "video_name": "00498.mp4",
+      "prompt": "A beautiful coastal beach in spring, waves lapping on sand, pixel art",
+      "dimensions": [
+        "appearance_style"
+      ],
+      "aux_info": {
+        "appearance_style": {
+          "appearance_style": "pixel art"
+        }
+      }
+    },
+    {
+      "video_name": "00499.mp4",
+      "prompt": "A beautiful coastal beach in spring, waves lapping on sand, in cyberpunk style",
+      "dimensions": [
+        "appearance_style"
+      ],
+      "aux_info": {
+        "appearance_style": {
+          "appearance_style": "in cyberpunk style"
+        }
+      }
+    },
+    {
+      "video_name": "00500.mp4",
+      "prompt": "A beautiful coastal beach in spring, waves lapping on sand, animated style",
+      "dimensions": [
+        "appearance_style"
+      ],
+      "aux_info": {
+        "appearance_style": {
+          "appearance_style": "animated style"
+        }
+      }
+    },
+    {
+      "video_name": "00501.mp4",
+      "prompt": "A beautiful coastal beach in spring, waves lapping on sand, watercolor painting",
+      "dimensions": [
+        "appearance_style"
+      ],
+      "aux_info": {
+        "appearance_style": {
+          "appearance_style": "watercolor painting"
+        }
+      }
+    },
+    {
+      "video_name": "00502.mp4",
+      "prompt": "A beautiful coastal beach in spring, waves lapping on sand, surrealism style",
+      "dimensions": [
+        "appearance_style"
+      ],
+      "aux_info": {
+        "appearance_style": {
+          "appearance_style": "surrealism style"
+        }
+      }
+    },
+    {
+      "video_name": "00503.mp4",
+      "prompt": "The bund Shanghai, Van Gogh style",
+      "dimensions": [
+        "appearance_style"
+      ],
+      "aux_info": {
+        "appearance_style": {
+          "appearance_style": "Van Gogh style"
+        }
+      }
+    },
+    {
+      "video_name": "00504.mp4",
+      "prompt": "The bund Shanghai, oil painting",
+      "dimensions": [
+        "appearance_style"
+      ],
+      "aux_info": {
+        "appearance_style": {
+          "appearance_style": "oil painting"
+        }
+      }
+    },
+    {
+      "video_name": "00505.mp4",
+      "prompt": "The bund Shanghai by Hokusai, in the style of Ukiyo",
+      "dimensions": [
+        "appearance_style"
+      ],
+      "aux_info": {
+        "appearance_style": {
+          "appearance_style": "by Hokusai, in the style of Ukiyo"
+        }
+      }
+    },
+    {
+      "video_name": "00506.mp4",
+      "prompt": "The bund Shanghai, black and white",
+      "dimensions": [
+        "appearance_style"
+      ],
+      "aux_info": {
+        "appearance_style": {
+          "appearance_style": "black and white"
+        }
+      }
+    },
+    {
+      "video_name": "00507.mp4",
+      "prompt": "The bund Shanghai, pixel art",
+      "dimensions": [
+        "appearance_style"
+      ],
+      "aux_info": {
+        "appearance_style": {
+          "appearance_style": "pixel art"
+        }
+      }
+    },
+    {
+      "video_name": "00508.mp4",
+      "prompt": "The bund Shanghai, in cyberpunk style",
+      "dimensions": [
+        "appearance_style"
+      ],
+      "aux_info": {
+        "appearance_style": {
+          "appearance_style": "in cyberpunk style"
+        }
+      }
+    },
+    {
+      "video_name": "00509.mp4",
+      "prompt": "The bund Shanghai, animated style",
+      "dimensions": [
+        "appearance_style"
+      ],
+      "aux_info": {
+        "appearance_style": {
+          "appearance_style": "animated style"
+        }
+      }
+    },
+    {
+      "video_name": "00510.mp4",
+      "prompt": "The bund Shanghai, watercolor painting",
+      "dimensions": [
+        "appearance_style"
+      ],
+      "aux_info": {
+        "appearance_style": {
+          "appearance_style": "watercolor painting"
+        }
+      }
+    },
+    {
+      "video_name": "00511.mp4",
+      "prompt": "The bund Shanghai, surrealism style",
+      "dimensions": [
+        "appearance_style"
+      ],
+      "aux_info": {
+        "appearance_style": {
+          "appearance_style": "surrealism style"
+        }
+      }
+    },
+    {
+      "video_name": "00512.mp4",
+      "prompt": "a shark is swimming in the ocean, Van Gogh style",
+      "dimensions": [
+        "appearance_style"
+      ],
+      "aux_info": {
+        "appearance_style": {
+          "appearance_style": "Van Gogh style"
+        }
+      }
+    },
+    {
+      "video_name": "00513.mp4",
+      "prompt": "a shark is swimming in the ocean, oil painting",
+      "dimensions": [
+        "appearance_style"
+      ],
+      "aux_info": {
+        "appearance_style": {
+          "appearance_style": "oil painting"
+        }
+      }
+    },
+    {
+      "video_name": "00409.mp4",
+      "prompt": "a red bicycle",
+      "dimensions": [
+        "color"
+      ],
+      "aux_info": {
+        "color": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "video_name": "00410.mp4",
+      "prompt": "a green bicycle",
+      "dimensions": [
+        "color"
+      ],
+      "aux_info": {
+        "color": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "video_name": "00411.mp4",
+      "prompt": "a blue bicycle",
+      "dimensions": [
+        "color"
+      ],
+      "aux_info": {
+        "color": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "video_name": "00412.mp4",
+      "prompt": "a yellow bicycle",
+      "dimensions": [
+        "color"
+      ],
+      "aux_info": {
+        "color": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "video_name": "00413.mp4",
+      "prompt": "an orange bicycle",
+      "dimensions": [
+        "color"
+      ],
+      "aux_info": {
+        "color": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "video_name": "00414.mp4",
+      "prompt": "a purple bicycle",
+      "dimensions": [
+        "color"
+      ],
+      "aux_info": {
+        "color": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "video_name": "00415.mp4",
+      "prompt": "a pink bicycle",
+      "dimensions": [
+        "color"
+      ],
+      "aux_info": {
+        "color": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "video_name": "00416.mp4",
+      "prompt": "a black bicycle",
+      "dimensions": [
+        "color"
+      ],
+      "aux_info": {
+        "color": {
+          "color": "black"
+        }
+      }
+    },
+    {
+      "video_name": "00417.mp4",
+      "prompt": "a white bicycle",
+      "dimensions": [
+        "color"
+      ],
+      "aux_info": {
+        "color": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "video_name": "00418.mp4",
+      "prompt": "a red car",
+      "dimensions": [
+        "color"
+      ],
+      "aux_info": {
+        "color": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "video_name": "00419.mp4",
+      "prompt": "a green car",
+      "dimensions": [
+        "color"
+      ],
+      "aux_info": {
+        "color": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "video_name": "00420.mp4",
+      "prompt": "a blue car",
+      "dimensions": [
+        "color"
+      ],
+      "aux_info": {
+        "color": {
+          "color": "blue"
+        }
+      }
+    },
+    {
+      "video_name": "00421.mp4",
+      "prompt": "a yellow car",
+      "dimensions": [
+        "color"
+      ],
+      "aux_info": {
+        "color": {
+          "color": "yellow"
+        }
+      }
+    },
+    {
+      "video_name": "00422.mp4",
+      "prompt": "an orange car",
+      "dimensions": [
+        "color"
+      ],
+      "aux_info": {
+        "color": {
+          "color": "orange"
+        }
+      }
+    },
+    {
+      "video_name": "00423.mp4",
+      "prompt": "a purple car",
+      "dimensions": [
+        "color"
+      ],
+      "aux_info": {
+        "color": {
+          "color": "purple"
+        }
+      }
+    },
+    {
+      "video_name": "00424.mp4",
+      "prompt": "a pink car",
+      "dimensions": [
+        "color"
+      ],
+      "aux_info": {
+        "color": {
+          "color": "pink"
+        }
+      }
+    },
+    {
+      "video_name": "00425.mp4",
+      "prompt": "a black car",
+      "dimensions": [
+        "color"
+      ],
+      "aux_info": {
+        "color": {
+          "color": "black"
+        }
+      }
+    },
+    {
+      "video_name": "00426.mp4",
+      "prompt": "a white car",
+      "dimensions": [
+        "color"
+      ],
+      "aux_info": {
+        "color": {
+          "color": "white"
+        }
+      }
+    },
+    {
+      "video_name": "00427.mp4",
+      "prompt": "a red bird",
+      "dimensions": [
+        "color"
+      ],
+      "aux_info": {
+        "color": {
+          "color": "red"
+        }
+      }
+    },
+    {
+      "video_name": "00428.mp4",
+      "prompt": "a green bird",
+      "dimensions": [
+        "color"
+      ],
+      "aux_info": {
+        "color": {
+          "color": "green"
+        }
+      }
+    },
+    {
+      "video_name": "00158.mp4",
+      "prompt": "A person is riding a bike",
+      "dimensions": [
+        "human_action"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00159.mp4",
+      "prompt": "A person is marching",
+      "dimensions": [
+        "human_action"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00160.mp4",
+      "prompt": "A person is roller skating",
+      "dimensions": [
+        "human_action"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00161.mp4",
+      "prompt": "A person is tasting beer",
+      "dimensions": [
+        "human_action"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00162.mp4",
+      "prompt": "A person is clapping",
+      "dimensions": [
+        "human_action"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00163.mp4",
+      "prompt": "A person is drawing",
+      "dimensions": [
+        "human_action"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00164.mp4",
+      "prompt": "A person is petting animal (not cat)",
+      "dimensions": [
+        "human_action"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00165.mp4",
+      "prompt": "A person is eating watermelon",
+      "dimensions": [
+        "human_action"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00166.mp4",
+      "prompt": "A person is playing harp",
+      "dimensions": [
+        "human_action"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00167.mp4",
+      "prompt": "A person is wrestling",
+      "dimensions": [
+        "human_action"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00168.mp4",
+      "prompt": "A person is riding scooter",
+      "dimensions": [
+        "human_action"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00169.mp4",
+      "prompt": "A person is sweeping floor",
+      "dimensions": [
+        "human_action"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00170.mp4",
+      "prompt": "A person is skateboarding",
+      "dimensions": [
+        "human_action"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00171.mp4",
+      "prompt": "A person is dunking basketball",
+      "dimensions": [
+        "human_action"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00172.mp4",
+      "prompt": "A person is playing flute",
+      "dimensions": [
+        "human_action"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00173.mp4",
+      "prompt": "A person is stretching leg",
+      "dimensions": [
+        "human_action"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00174.mp4",
+      "prompt": "A person is tying tie",
+      "dimensions": [
+        "human_action"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00175.mp4",
+      "prompt": "A person is skydiving",
+      "dimensions": [
+        "human_action"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00176.mp4",
+      "prompt": "A person is shooting goal (soccer)",
+      "dimensions": [
+        "human_action"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00177.mp4",
+      "prompt": "A person is playing piano",
+      "dimensions": [
+        "human_action"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00076.mp4",
+      "prompt": "a bird and a cat",
+      "dimensions": [
+        "multiple_objects"
+      ],
+      "aux_info": {
+        "multiple_objects": {
+          "object": "bird and cat"
+        }
+      }
+    },
+    {
+      "video_name": "00077.mp4",
+      "prompt": "a cat and a dog",
+      "dimensions": [
+        "multiple_objects"
+      ],
+      "aux_info": {
+        "multiple_objects": {
+          "object": "cat and dog"
+        }
+      }
+    },
+    {
+      "video_name": "00078.mp4",
+      "prompt": "a dog and a horse",
+      "dimensions": [
+        "multiple_objects"
+      ],
+      "aux_info": {
+        "multiple_objects": {
+          "object": "dog and horse"
+        }
+      }
+    },
+    {
+      "video_name": "00079.mp4",
+      "prompt": "a horse and a sheep",
+      "dimensions": [
+        "multiple_objects"
+      ],
+      "aux_info": {
+        "multiple_objects": {
+          "object": "horse and sheep"
+        }
+      }
+    },
+    {
+      "video_name": "00080.mp4",
+      "prompt": "a sheep and a cow",
+      "dimensions": [
+        "multiple_objects"
+      ],
+      "aux_info": {
+        "multiple_objects": {
+          "object": "sheep and cow"
+        }
+      }
+    },
+    {
+      "video_name": "00081.mp4",
+      "prompt": "a cow and an elephant",
+      "dimensions": [
+        "multiple_objects"
+      ],
+      "aux_info": {
+        "multiple_objects": {
+          "object": "cow and elephant"
+        }
+      }
+    },
+    {
+      "video_name": "00082.mp4",
+      "prompt": "an elephant and a bear",
+      "dimensions": [
+        "multiple_objects"
+      ],
+      "aux_info": {
+        "multiple_objects": {
+          "object": "elephant and bear"
+        }
+      }
+    },
+    {
+      "video_name": "00083.mp4",
+      "prompt": "a bear and a zebra",
+      "dimensions": [
+        "multiple_objects"
+      ],
+      "aux_info": {
+        "multiple_objects": {
+          "object": "bear and zebra"
+        }
+      }
+    },
+    {
+      "video_name": "00084.mp4",
+      "prompt": "a zebra and a giraffe",
+      "dimensions": [
+        "multiple_objects"
+      ],
+      "aux_info": {
+        "multiple_objects": {
+          "object": "zebra and giraffe"
+        }
+      }
+    },
+    {
+      "video_name": "00085.mp4",
+      "prompt": "a giraffe and a bird",
+      "dimensions": [
+        "multiple_objects"
+      ],
+      "aux_info": {
+        "multiple_objects": {
+          "object": "giraffe and bird"
+        }
+      }
+    },
+    {
+      "video_name": "00086.mp4",
+      "prompt": "a chair and a couch",
+      "dimensions": [
+        "multiple_objects"
+      ],
+      "aux_info": {
+        "multiple_objects": {
+          "object": "chair and couch"
+        }
+      }
+    },
+    {
+      "video_name": "00087.mp4",
+      "prompt": "a couch and a potted plant",
+      "dimensions": [
+        "multiple_objects"
+      ],
+      "aux_info": {
+        "multiple_objects": {
+          "object": "couch and potted plant"
+        }
+      }
+    },
+    {
+      "video_name": "00088.mp4",
+      "prompt": "a potted plant and a tv",
+      "dimensions": [
+        "multiple_objects"
+      ],
+      "aux_info": {
+        "multiple_objects": {
+          "object": "potted plant and tv"
+        }
+      }
+    },
+    {
+      "video_name": "00089.mp4",
+      "prompt": "a tv and a laptop",
+      "dimensions": [
+        "multiple_objects"
+      ],
+      "aux_info": {
+        "multiple_objects": {
+          "object": "tv and laptop"
+        }
+      }
+    },
+    {
+      "video_name": "00090.mp4",
+      "prompt": "a laptop and a remote",
+      "dimensions": [
+        "multiple_objects"
+      ],
+      "aux_info": {
+        "multiple_objects": {
+          "object": "laptop and remote"
+        }
+      }
+    },
+    {
+      "video_name": "00091.mp4",
+      "prompt": "a remote and a keyboard",
+      "dimensions": [
+        "multiple_objects"
+      ],
+      "aux_info": {
+        "multiple_objects": {
+          "object": "remote and keyboard"
+        }
+      }
+    },
+    {
+      "video_name": "00092.mp4",
+      "prompt": "a keyboard and a cell phone",
+      "dimensions": [
+        "multiple_objects"
+      ],
+      "aux_info": {
+        "multiple_objects": {
+          "object": "keyboard and cell phone"
+        }
+      }
+    },
+    {
+      "video_name": "00093.mp4",
+      "prompt": "a cell phone and a book",
+      "dimensions": [
+        "multiple_objects"
+      ],
+      "aux_info": {
+        "multiple_objects": {
+          "object": "cell phone and book"
+        }
+      }
+    },
+    {
+      "video_name": "00094.mp4",
+      "prompt": "a book and a clock",
+      "dimensions": [
+        "multiple_objects"
+      ],
+      "aux_info": {
+        "multiple_objects": {
+          "object": "book and clock"
+        }
+      }
+    },
+    {
+      "video_name": "00095.mp4",
+      "prompt": "a clock and a backpack",
+      "dimensions": [
+        "multiple_objects"
+      ],
+      "aux_info": {
+        "multiple_objects": {
+          "object": "clock and backpack"
+        }
+      }
+    },
+    {
+      "video_name": "00330.mp4",
+      "prompt": "a person",
+      "dimensions": [
+        "object_class"
+      ],
+      "aux_info": {
+        "object_class": {
+          "object": "person"
+        }
+      }
+    },
+    {
+      "video_name": "00331.mp4",
+      "prompt": "a bicycle",
+      "dimensions": [
+        "object_class"
+      ],
+      "aux_info": {
+        "object_class": {
+          "object": "bicycle"
+        }
+      }
+    },
+    {
+      "video_name": "00332.mp4",
+      "prompt": "a car",
+      "dimensions": [
+        "object_class"
+      ],
+      "aux_info": {
+        "object_class": {
+          "object": "car"
+        }
+      }
+    },
+    {
+      "video_name": "00333.mp4",
+      "prompt": "a motorcycle",
+      "dimensions": [
+        "object_class"
+      ],
+      "aux_info": {
+        "object_class": {
+          "object": "motorcycle"
+        }
+      }
+    },
+    {
+      "video_name": "00334.mp4",
+      "prompt": "an airplane",
+      "dimensions": [
+        "object_class"
+      ],
+      "aux_info": {
+        "object_class": {
+          "object": "airplane"
+        }
+      }
+    },
+    {
+      "video_name": "00335.mp4",
+      "prompt": "a bus",
+      "dimensions": [
+        "object_class"
+      ],
+      "aux_info": {
+        "object_class": {
+          "object": "bus"
+        }
+      }
+    },
+    {
+      "video_name": "00336.mp4",
+      "prompt": "a train",
+      "dimensions": [
+        "object_class"
+      ],
+      "aux_info": {
+        "object_class": {
+          "object": "train"
+        }
+      }
+    },
+    {
+      "video_name": "00337.mp4",
+      "prompt": "a truck",
+      "dimensions": [
+        "object_class"
+      ],
+      "aux_info": {
+        "object_class": {
+          "object": "truck"
+        }
+      }
+    },
+    {
+      "video_name": "00338.mp4",
+      "prompt": "a boat",
+      "dimensions": [
+        "object_class"
+      ],
+      "aux_info": {
+        "object_class": {
+          "object": "boat"
+        }
+      }
+    },
+    {
+      "video_name": "00339.mp4",
+      "prompt": "a traffic light",
+      "dimensions": [
+        "object_class"
+      ],
+      "aux_info": {
+        "object_class": {
+          "object": "traffic light"
+        }
+      }
+    },
+    {
+      "video_name": "00340.mp4",
+      "prompt": "a fire hydrant",
+      "dimensions": [
+        "object_class"
+      ],
+      "aux_info": {
+        "object_class": {
+          "object": "fire hydrant"
+        }
+      }
+    },
+    {
+      "video_name": "00341.mp4",
+      "prompt": "a stop sign",
+      "dimensions": [
+        "object_class"
+      ],
+      "aux_info": {
+        "object_class": {
+          "object": "stop sign"
+        }
+      }
+    },
+    {
+      "video_name": "00342.mp4",
+      "prompt": "a parking meter",
+      "dimensions": [
+        "object_class"
+      ],
+      "aux_info": {
+        "object_class": {
+          "object": "parking meter"
+        }
+      }
+    },
+    {
+      "video_name": "00343.mp4",
+      "prompt": "a bench",
+      "dimensions": [
+        "object_class"
+      ],
+      "aux_info": {
+        "object_class": {
+          "object": "bench"
+        }
+      }
+    },
+    {
+      "video_name": "00344.mp4",
+      "prompt": "a bird",
+      "dimensions": [
+        "object_class"
+      ],
+      "aux_info": {
+        "object_class": {
+          "object": "bird"
+        }
+      }
+    },
+    {
+      "video_name": "00345.mp4",
+      "prompt": "a cat",
+      "dimensions": [
+        "object_class"
+      ],
+      "aux_info": {
+        "object_class": {
+          "object": "cat"
+        }
+      }
+    },
+    {
+      "video_name": "00346.mp4",
+      "prompt": "a dog",
+      "dimensions": [
+        "object_class"
+      ],
+      "aux_info": {
+        "object_class": {
+          "object": "dog"
+        }
+      }
+    },
+    {
+      "video_name": "00347.mp4",
+      "prompt": "a horse",
+      "dimensions": [
+        "object_class"
+      ],
+      "aux_info": {
+        "object_class": {
+          "object": "horse"
+        }
+      }
+    },
+    {
+      "video_name": "00348.mp4",
+      "prompt": "a sheep",
+      "dimensions": [
+        "object_class"
+      ],
+      "aux_info": {
+        "object_class": {
+          "object": "sheep"
+        }
+      }
+    },
+    {
+      "video_name": "00349.mp4",
+      "prompt": "a cow",
+      "dimensions": [
+        "object_class"
+      ],
+      "aux_info": {
+        "object_class": {
+          "object": "cow"
+        }
+      }
+    },
+    {
+      "video_name": "00861.mp4",
+      "prompt": "a bicycle on the left of a car, front view",
+      "dimensions": [
+        "spatial_relationship"
+      ],
+      "aux_info": {
+        "spatial_relationship": {
+          "spatial_relationship": {
+            "object_a": "bicycle",
+            "object_b": "car",
+            "relationship": "on the left of"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00862.mp4",
+      "prompt": "a car on the right of a motorcycle, front view",
+      "dimensions": [
+        "spatial_relationship"
+      ],
+      "aux_info": {
+        "spatial_relationship": {
+          "spatial_relationship": {
+            "object_a": "car",
+            "object_b": "motorcycle",
+            "relationship": "on the right of"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00863.mp4",
+      "prompt": "a motorcycle on the left of a bus, front view",
+      "dimensions": [
+        "spatial_relationship"
+      ],
+      "aux_info": {
+        "spatial_relationship": {
+          "spatial_relationship": {
+            "object_a": "motorcycle",
+            "object_b": "bus",
+            "relationship": "on the left of"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00864.mp4",
+      "prompt": "a bus on the right of a traffic light, front view",
+      "dimensions": [
+        "spatial_relationship"
+      ],
+      "aux_info": {
+        "spatial_relationship": {
+          "spatial_relationship": {
+            "object_a": "bus",
+            "object_b": "traffic light",
+            "relationship": "on the right of"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00865.mp4",
+      "prompt": "a traffic light on the left of a fire hydrant, front view",
+      "dimensions": [
+        "spatial_relationship"
+      ],
+      "aux_info": {
+        "spatial_relationship": {
+          "spatial_relationship": {
+            "object_a": "traffic light",
+            "object_b": "fire hydrant",
+            "relationship": "on the left of"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00866.mp4",
+      "prompt": "a fire hydrant on the right of a stop sign, front view",
+      "dimensions": [
+        "spatial_relationship"
+      ],
+      "aux_info": {
+        "spatial_relationship": {
+          "spatial_relationship": {
+            "object_a": "fire hydrant",
+            "object_b": "stop sign",
+            "relationship": "on the right of"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00867.mp4",
+      "prompt": "a stop sign on the left of a parking meter, front view",
+      "dimensions": [
+        "spatial_relationship"
+      ],
+      "aux_info": {
+        "spatial_relationship": {
+          "spatial_relationship": {
+            "object_a": "stop sign",
+            "object_b": "parking meter",
+            "relationship": "on the left of"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00868.mp4",
+      "prompt": "a parking meter on the right of a bench, front view",
+      "dimensions": [
+        "spatial_relationship"
+      ],
+      "aux_info": {
+        "spatial_relationship": {
+          "spatial_relationship": {
+            "object_a": "parking meter",
+            "object_b": "bench",
+            "relationship": "on the right of"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00869.mp4",
+      "prompt": "a bench on the left of a truck, front view",
+      "dimensions": [
+        "spatial_relationship"
+      ],
+      "aux_info": {
+        "spatial_relationship": {
+          "spatial_relationship": {
+            "object_a": "bench",
+            "object_b": "truck",
+            "relationship": "on the left of"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00870.mp4",
+      "prompt": "a truck on the right of a bicycle, front view",
+      "dimensions": [
+        "spatial_relationship"
+      ],
+      "aux_info": {
+        "spatial_relationship": {
+          "spatial_relationship": {
+            "object_a": "truck",
+            "object_b": "bicycle",
+            "relationship": "on the right of"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00871.mp4",
+      "prompt": "a bird on the left of a cat, front view",
+      "dimensions": [
+        "spatial_relationship"
+      ],
+      "aux_info": {
+        "spatial_relationship": {
+          "spatial_relationship": {
+            "object_a": "bird",
+            "object_b": "cat",
+            "relationship": "on the left of"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00872.mp4",
+      "prompt": "a cat on the right of a dog, front view",
+      "dimensions": [
+        "spatial_relationship"
+      ],
+      "aux_info": {
+        "spatial_relationship": {
+          "spatial_relationship": {
+            "object_a": "cat",
+            "object_b": "dog",
+            "relationship": "on the right of"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00873.mp4",
+      "prompt": "a dog on the left of a horse, front view",
+      "dimensions": [
+        "spatial_relationship"
+      ],
+      "aux_info": {
+        "spatial_relationship": {
+          "spatial_relationship": {
+            "object_a": "dog",
+            "object_b": "horse",
+            "relationship": "on the left of"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00874.mp4",
+      "prompt": "a horse on the right of a sheep, front view",
+      "dimensions": [
+        "spatial_relationship"
+      ],
+      "aux_info": {
+        "spatial_relationship": {
+          "spatial_relationship": {
+            "object_a": "horse",
+            "object_b": "sheep",
+            "relationship": "on the right of"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00875.mp4",
+      "prompt": "a sheep on the left of a cow, front view",
+      "dimensions": [
+        "spatial_relationship"
+      ],
+      "aux_info": {
+        "spatial_relationship": {
+          "spatial_relationship": {
+            "object_a": "sheep",
+            "object_b": "cow",
+            "relationship": "on the left of"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00876.mp4",
+      "prompt": "a cow on the right of an elephant, front view",
+      "dimensions": [
+        "spatial_relationship"
+      ],
+      "aux_info": {
+        "spatial_relationship": {
+          "spatial_relationship": {
+            "object_a": "cow",
+            "object_b": "elephant",
+            "relationship": "on the right of"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00877.mp4",
+      "prompt": "an elephant on the left of a bear, front view",
+      "dimensions": [
+        "spatial_relationship"
+      ],
+      "aux_info": {
+        "spatial_relationship": {
+          "spatial_relationship": {
+            "object_a": "elephant",
+            "object_b": "bear",
+            "relationship": "on the left of"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00878.mp4",
+      "prompt": "a bear on the right of a zebra, front view",
+      "dimensions": [
+        "spatial_relationship"
+      ],
+      "aux_info": {
+        "spatial_relationship": {
+          "spatial_relationship": {
+            "object_a": "bear",
+            "object_b": "zebra",
+            "relationship": "on the right of"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00879.mp4",
+      "prompt": "a zebra on the left of a giraffe, front view",
+      "dimensions": [
+        "spatial_relationship"
+      ],
+      "aux_info": {
+        "spatial_relationship": {
+          "spatial_relationship": {
+            "object_a": "zebra",
+            "object_b": "giraffe",
+            "relationship": "on the left of"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00880.mp4",
+      "prompt": "a giraffe on the right of a bird, front view",
+      "dimensions": [
+        "spatial_relationship"
+      ],
+      "aux_info": {
+        "spatial_relationship": {
+          "spatial_relationship": {
+            "object_a": "giraffe",
+            "object_b": "bird",
+            "relationship": "on the right of"
+          }
+        }
+      }
+    },
+    {
+      "video_name": "00001.mp4",
+      "prompt": "In a still frame, a stop sign",
+      "dimensions": [
+        "temporal_flickering"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00002.mp4",
+      "prompt": "a toilet, frozen in time",
+      "dimensions": [
+        "temporal_flickering"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00003.mp4",
+      "prompt": "a laptop, frozen in time",
+      "dimensions": [
+        "temporal_flickering"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00004.mp4",
+      "prompt": "A tranquil tableau of alley",
+      "dimensions": [
+        "temporal_flickering"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00005.mp4",
+      "prompt": "A tranquil tableau of bar",
+      "dimensions": [
+        "temporal_flickering"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00006.mp4",
+      "prompt": "A tranquil tableau of barn",
+      "dimensions": [
+        "temporal_flickering"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00007.mp4",
+      "prompt": "A tranquil tableau of bathroom",
+      "dimensions": [
+        "temporal_flickering"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00008.mp4",
+      "prompt": "A tranquil tableau of bedroom",
+      "dimensions": [
+        "temporal_flickering"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00009.mp4",
+      "prompt": "A tranquil tableau of cliff",
+      "dimensions": [
+        "temporal_flickering"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00010.mp4",
+      "prompt": "In a still frame, courtyard",
+      "dimensions": [
+        "temporal_flickering"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00011.mp4",
+      "prompt": "In a still frame, gas station",
+      "dimensions": [
+        "temporal_flickering"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00012.mp4",
+      "prompt": "A tranquil tableau of house",
+      "dimensions": [
+        "temporal_flickering"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00013.mp4",
+      "prompt": "indoor gymnasium, frozen in time",
+      "dimensions": [
+        "temporal_flickering"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00014.mp4",
+      "prompt": "A tranquil tableau of indoor library",
+      "dimensions": [
+        "temporal_flickering"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00015.mp4",
+      "prompt": "A tranquil tableau of kitchen",
+      "dimensions": [
+        "temporal_flickering"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00016.mp4",
+      "prompt": "A tranquil tableau of palace",
+      "dimensions": [
+        "temporal_flickering"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00017.mp4",
+      "prompt": "In a still frame, parking lot",
+      "dimensions": [
+        "temporal_flickering"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00018.mp4",
+      "prompt": "In a still frame, phone booth",
+      "dimensions": [
+        "temporal_flickering"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00019.mp4",
+      "prompt": "A tranquil tableau of restaurant",
+      "dimensions": [
+        "temporal_flickering"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00020.mp4",
+      "prompt": "A tranquil tableau of tower",
+      "dimensions": [
+        "temporal_flickering"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00584.mp4",
+      "prompt": "A beautiful coastal beach in spring, waves lapping on sand, in super slow motion",
+      "dimensions": [
+        "temporal_style"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00585.mp4",
+      "prompt": "A beautiful coastal beach in spring, waves lapping on sand, zoom in",
+      "dimensions": [
+        "temporal_style"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00586.mp4",
+      "prompt": "A beautiful coastal beach in spring, waves lapping on sand, zoom out",
+      "dimensions": [
+        "temporal_style"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00587.mp4",
+      "prompt": "A beautiful coastal beach in spring, waves lapping on sand, pan left",
+      "dimensions": [
+        "temporal_style"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00588.mp4",
+      "prompt": "A beautiful coastal beach in spring, waves lapping on sand, pan right",
+      "dimensions": [
+        "temporal_style"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00589.mp4",
+      "prompt": "A beautiful coastal beach in spring, waves lapping on sand, tilt up",
+      "dimensions": [
+        "temporal_style"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00590.mp4",
+      "prompt": "A beautiful coastal beach in spring, waves lapping on sand, tilt down",
+      "dimensions": [
+        "temporal_style"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00591.mp4",
+      "prompt": "A beautiful coastal beach in spring, waves lapping on sand, with an intense shaking effect",
+      "dimensions": [
+        "temporal_style"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00592.mp4",
+      "prompt": "A beautiful coastal beach in spring, waves lapping on sand, featuring a steady and smooth perspective",
+      "dimensions": [
+        "temporal_style"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00593.mp4",
+      "prompt": "A beautiful coastal beach in spring, waves lapping on sand, racking focus",
+      "dimensions": [
+        "temporal_style"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00594.mp4",
+      "prompt": "The bund Shanghai, in super slow motion",
+      "dimensions": [
+        "temporal_style"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00595.mp4",
+      "prompt": "The bund Shanghai, zoom in",
+      "dimensions": [
+        "temporal_style"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00596.mp4",
+      "prompt": "The bund Shanghai, zoom out",
+      "dimensions": [
+        "temporal_style"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00597.mp4",
+      "prompt": "The bund Shanghai, pan left",
+      "dimensions": [
+        "temporal_style"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00598.mp4",
+      "prompt": "The bund Shanghai, pan right",
+      "dimensions": [
+        "temporal_style"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00599.mp4",
+      "prompt": "The bund Shanghai, tilt up",
+      "dimensions": [
+        "temporal_style"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00600.mp4",
+      "prompt": "The bund Shanghai, tilt down",
+      "dimensions": [
+        "temporal_style"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00601.mp4",
+      "prompt": "The bund Shanghai, with an intense shaking effect",
+      "dimensions": [
+        "temporal_style"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00602.mp4",
+      "prompt": "The bund Shanghai, featuring a steady and smooth perspective",
+      "dimensions": [
+        "temporal_style"
+      ],
+      "aux_info": {}
+    },
+    {
+      "video_name": "00603.mp4",
+      "prompt": "The bund Shanghai, racking focus",
+      "dimensions": [
+        "temporal_style"
+      ],
+      "aux_info": {}
+    }
+  ]
+}

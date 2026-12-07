@@ -1,0 +1,584 @@
+{
+ "suite": "VBench-I2V",
+ "tool": "图生视频。3 个条件维度与 7 个质量维度评估参考图、提示词和生成视频的一致性及视频质量。",
+ "source": "https://huggingface.co/spaces/Vchitect/VBench_Leaderboard",
+ "snapshot": "2026-11-11",
+ "heading": "VBench-I2V 官方排行榜对比",
+ "metrics": {
+  "i2v_subject": {
+   "label": "图像主体一致性",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "i2v_background": {
+   "label": "图像背景一致性",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "camera_motion": {
+   "label": "镜头运动",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "subject_consistency": {
+   "label": "主体一致性",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "background_consistency": {
+   "label": "背景一致性",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "temporal_flickering": {
+   "label": "时间闪烁",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "motion_smoothness": {
+   "label": "运动平滑度",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "dynamic_degree": {
+   "label": "动态程度",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "aesthetic_quality": {
+   "label": "美学质量",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "imaging_quality": {
+   "label": "成像质量",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  }
+ },
+ "models": [
+  {
+   "model": "DreamX-World-1.0",
+   "scores": {
+    "i2v_subject": 98.27,
+    "i2v_background": 99.04,
+    "camera_motion": 85.82,
+    "subject_consistency": 95.35,
+    "background_consistency": 97.24,
+    "motion_smoothness": 98.52,
+    "dynamic_degree": 72.11,
+    "aesthetic_quality": 63.7,
+    "imaging_quality": 71.46
+   }
+  },
+  {
+   "model": "Vivy-R-Vision-3B",
+   "scores": {
+    "i2v_subject": 98.45,
+    "i2v_background": 99.12,
+    "camera_motion": 84.8,
+    "subject_consistency": 95.18,
+    "background_consistency": 97.12,
+    "motion_smoothness": 98.54,
+    "dynamic_degree": 66.4,
+    "aesthetic_quality": 63.85,
+    "imaging_quality": 70.82
+   }
+  },
+  {
+   "model": "ToMoviee-2.0",
+   "scores": {
+    "i2v_subject": 99.05,
+    "i2v_background": 99.64,
+    "camera_motion": 83.51,
+    "subject_consistency": 95.12,
+    "background_consistency": 97.1,
+    "motion_smoothness": 99.1,
+    "dynamic_degree": 47.07,
+    "aesthetic_quality": 64.0,
+    "imaging_quality": 70.15
+   }
+  },
+  {
+   "model": "Steamer-I2V",
+   "scores": {
+    "i2v_subject": 98.02,
+    "i2v_background": 99.37,
+    "camera_motion": 58.58,
+    "subject_consistency": 93.45,
+    "background_consistency": 96.99,
+    "motion_smoothness": 98.47,
+    "dynamic_degree": 68.13,
+    "aesthetic_quality": 63.94,
+    "imaging_quality": 70.48
+   }
+  },
+  {
+   "model": "Magi-1",
+   "scores": {
+    "i2v_subject": 98.39,
+    "i2v_background": 99.0,
+    "camera_motion": 50.85,
+    "subject_consistency": 93.96,
+    "background_consistency": 96.74,
+    "motion_smoothness": 98.68,
+    "dynamic_degree": 68.21,
+    "aesthetic_quality": 64.74,
+    "imaging_quality": 69.71
+   }
+  },
+  {
+   "model": "Pi",
+   "scores": {
+    "i2v_subject": 98.67,
+    "i2v_background": 98.87,
+    "camera_motion": 51.2,
+    "subject_consistency": 96.87,
+    "background_consistency": 97.5,
+    "motion_smoothness": 99.18,
+    "dynamic_degree": 49.93,
+    "aesthetic_quality": 61.91,
+    "imaging_quality": 72.86
+   }
+  },
+  {
+   "model": "JT-CV",
+   "scores": {
+    "i2v_subject": 99.14,
+    "i2v_background": 99.58,
+    "camera_motion": 61.81,
+    "subject_consistency": 95.87,
+    "background_consistency": 97.48,
+    "motion_smoothness": 99.25,
+    "dynamic_degree": 38.7,
+    "aesthetic_quality": 62.37,
+    "imaging_quality": 70.77
+   }
+  },
+  {
+   "model": "Wan2.2-TI2V-5B (Qwen prompt-optimized)",
+   "scores": {
+    "i2v_subject": 98.43,
+    "i2v_background": 99.27,
+    "camera_motion": 50.69,
+    "subject_consistency": 94.95,
+    "background_consistency": 96.81,
+    "motion_smoothness": 98.65,
+    "dynamic_degree": 52.85,
+    "aesthetic_quality": 64.01,
+    "imaging_quality": 70.7
+   }
+  },
+  {
+   "model": "Wan2.2-I2V-A14B (Qwen prompt-optimized)",
+   "scores": {
+    "i2v_subject": 98.6,
+    "i2v_background": 99.56,
+    "camera_motion": 49.1,
+    "subject_consistency": 94.99,
+    "background_consistency": 97.13,
+    "motion_smoothness": 98.22,
+    "dynamic_degree": 48.62,
+    "aesthetic_quality": 64.71,
+    "imaging_quality": 70.67
+   }
+  },
+  {
+   "model": "MUG-V",
+   "scores": {
+    "i2v_subject": 98.82,
+    "i2v_background": 99.51,
+    "camera_motion": 23.17,
+    "subject_consistency": 95.73,
+    "background_consistency": 98.52,
+    "motion_smoothness": 98.9,
+    "dynamic_degree": 57.24,
+    "aesthetic_quality": 61.37,
+    "imaging_quality": 68.48
+   }
+  },
+  {
+   "model": "Dynamic-I2V-5B",
+   "scores": {
+    "i2v_subject": 98.83,
+    "i2v_background": 98.97,
+    "camera_motion": 88.1,
+    "subject_consistency": 96.21,
+    "background_consistency": 98.39,
+    "motion_smoothness": 98.88,
+    "dynamic_degree": 27.15,
+    "aesthetic_quality": 60.1,
+    "imaging_quality": 69.23
+   }
+  },
+  {
+   "model": "Step-Video-TI2V",
+   "scores": {
+    "i2v_subject": 97.86,
+    "i2v_background": 98.63,
+    "camera_motion": 49.23,
+    "subject_consistency": 96.02,
+    "background_consistency": 97.06,
+    "motion_smoothness": 99.24,
+    "dynamic_degree": 48.78,
+    "aesthetic_quality": 62.29,
+    "imaging_quality": 70.44
+   }
+  },
+  {
+   "model": "Gen-4-I2V",
+   "scores": {
+    "i2v_subject": 97.84,
+    "i2v_background": 97.46,
+    "camera_motion": 68.26,
+    "subject_consistency": 93.23,
+    "background_consistency": 96.79,
+    "motion_smoothness": 98.99,
+    "dynamic_degree": 55.2,
+    "aesthetic_quality": 61.77,
+    "imaging_quality": 70.41
+   }
+  },
+  {
+   "model": "Wan2.2-I2V-A14B (w/o prompt-optimized)",
+   "scores": {
+    "i2v_subject": 97.52,
+    "i2v_background": 99.03,
+    "camera_motion": 54.44,
+    "subject_consistency": 94.68,
+    "background_consistency": 96.72,
+    "motion_smoothness": 98.32,
+    "dynamic_degree": 52.85,
+    "aesthetic_quality": 61.53,
+    "imaging_quality": 70.36
+   }
+  },
+  {
+   "model": "CogVideoSFT",
+   "scores": {
+    "i2v_subject": 97.67,
+    "i2v_background": 98.76,
+    "camera_motion": 84.93,
+    "subject_consistency": 95.47,
+    "background_consistency": 98.3,
+    "motion_smoothness": 98.35,
+    "dynamic_degree": 36.51,
+    "aesthetic_quality": 59.76,
+    "imaging_quality": 67.64
+   }
+  },
+  {
+   "model": "DynamiCrafter-1024",
+   "scores": {
+    "i2v_subject": 98.17,
+    "i2v_background": 98.6,
+    "camera_motion": 35.81,
+    "subject_consistency": 95.69,
+    "background_consistency": 97.38,
+    "motion_smoothness": 97.38,
+    "dynamic_degree": 47.4,
+    "aesthetic_quality": 66.46,
+    "imaging_quality": 69.34
+   }
+  },
+  {
+   "model": "LTX-2-I2V (w/o prompt-optimized)",
+   "scores": {
+    "i2v_subject": 99.38,
+    "i2v_background": 99.35,
+    "camera_motion": 43.09,
+    "subject_consistency": 97.65,
+    "background_consistency": 97.25,
+    "motion_smoothness": 99.29,
+    "dynamic_degree": 8.54,
+    "aesthetic_quality": 63.61,
+    "imaging_quality": 72.72
+   }
+  },
+  {
+   "model": "DynamiCrafter-CIL-512",
+   "scores": {
+    "i2v_subject": 95.79,
+    "i2v_background": 97.66,
+    "camera_motion": 28.7,
+    "subject_consistency": 94.87,
+    "background_consistency": 98.33,
+    "motion_smoothness": 97.06,
+    "dynamic_degree": 83.01,
+    "aesthetic_quality": 60.52,
+    "imaging_quality": 67.31
+   }
+  },
+  {
+   "model": "Pusa-V1.0",
+   "scores": {
+    "i2v_subject": 97.64,
+    "i2v_background": 99.24,
+    "camera_motion": 29.46,
+    "subject_consistency": 92.27,
+    "background_consistency": 96.02,
+    "motion_smoothness": 98.48,
+    "dynamic_degree": 52.6,
+    "aesthetic_quality": 63.15,
+    "imaging_quality": 68.27
+   }
+  },
+  {
+   "model": "DynamiCrafter-512",
+   "scores": {
+    "i2v_subject": 97.21,
+    "i2v_background": 97.4,
+    "camera_motion": 31.98,
+    "subject_consistency": 93.81,
+    "background_consistency": 96.64,
+    "motion_smoothness": 96.84,
+    "dynamic_degree": 69.67,
+    "aesthetic_quality": 60.88,
+    "imaging_quality": 68.6
+   }
+  },
+  {
+   "model": "Wan2.1-I2V-14B-720P",
+   "scores": {
+    "i2v_subject": 96.95,
+    "i2v_background": 96.44,
+    "camera_motion": 34.76,
+    "subject_consistency": 94.86,
+    "background_consistency": 97.07,
+    "motion_smoothness": 97.9,
+    "dynamic_degree": 51.38,
+    "aesthetic_quality": 64.75,
+    "imaging_quality": 70.44
+   }
+  },
+  {
+   "model": "HunyuanVideo-I2V",
+   "scores": {
+    "i2v_subject": 98.53,
+    "i2v_background": 97.37,
+    "camera_motion": 49.91,
+    "subject_consistency": 95.26,
+    "background_consistency": 96.7,
+    "motion_smoothness": 99.23,
+    "dynamic_degree": 22.2,
+    "aesthetic_quality": 62.55,
+    "imaging_quality": 70.14
+   }
+  },
+  {
+   "model": "STIV (Apple)",
+   "scores": {
+    "i2v_subject": 98.96,
+    "i2v_background": 97.35,
+    "camera_motion": 11.17,
+    "subject_consistency": 98.4,
+    "background_consistency": 98.39,
+    "motion_smoothness": 99.61,
+    "dynamic_degree": 15.28,
+    "aesthetic_quality": 66.0,
+    "imaging_quality": 70.81
+   }
+  },
+  {
+   "model": "CogVideoX-5b-I2V",
+   "scores": {
+    "i2v_subject": 97.19,
+    "i2v_background": 96.74,
+    "camera_motion": 67.68,
+    "subject_consistency": 94.34,
+    "background_consistency": 96.42,
+    "motion_smoothness": 98.4,
+    "dynamic_degree": 33.17,
+    "aesthetic_quality": 61.87,
+    "imaging_quality": 70.01
+   }
+  },
+  {
+   "model": "Animate-Anything",
+   "scores": {
+    "i2v_subject": 98.76,
+    "i2v_background": 98.58,
+    "camera_motion": 13.08,
+    "subject_consistency": 98.9,
+    "background_consistency": 98.19,
+    "motion_smoothness": 98.61,
+    "dynamic_degree": 2.68,
+    "aesthetic_quality": 67.12,
+    "imaging_quality": 72.09
+   }
+  },
+  {
+   "model": "I2VGen-XL(trim-last-two-frames)",
+   "scores": {
+    "i2v_subject": 97.52,
+    "i2v_background": 97.68,
+    "camera_motion": 13.0,
+    "subject_consistency": 96.36,
+    "background_consistency": 97.93,
+    "motion_smoothness": 98.31,
+    "dynamic_degree": 24.96,
+    "aesthetic_quality": 65.33,
+    "imaging_quality": 69.85
+   }
+  },
+  {
+   "model": "SEINE-512x512",
+   "scores": {
+    "i2v_subject": 97.15,
+    "i2v_background": 96.94,
+    "camera_motion": 20.97,
+    "subject_consistency": 95.28,
+    "background_consistency": 97.12,
+    "motion_smoothness": 97.12,
+    "dynamic_degree": 27.07,
+    "aesthetic_quality": 64.55,
+    "imaging_quality": 71.39
+   }
+  },
+  {
+   "model": "I2VGen-XL",
+   "scores": {
+    "i2v_subject": 96.48,
+    "i2v_background": 96.83,
+    "camera_motion": 18.48,
+    "subject_consistency": 94.18,
+    "background_consistency": 97.09,
+    "motion_smoothness": 98.34,
+    "dynamic_degree": 26.1,
+    "aesthetic_quality": 64.82,
+    "imaging_quality": 69.14
+   }
+  },
+  {
+   "model": "DynamiCrafter-256",
+   "scores": {
+    "i2v_subject": 97.05,
+    "i2v_background": 97.56,
+    "camera_motion": 20.92,
+    "subject_consistency": 94.74,
+    "background_consistency": 98.29,
+    "motion_smoothness": 97.83,
+    "dynamic_degree": 40.57,
+    "aesthetic_quality": 58.71,
+    "imaging_quality": 62.28
+   }
+  },
+  {
+   "model": "SEINE-512x320",
+   "scores": {
+    "i2v_subject": 96.57,
+    "i2v_background": 96.8,
+    "camera_motion": 23.67,
+    "subject_consistency": 94.2,
+    "background_consistency": 97.26,
+    "motion_smoothness": 96.68,
+    "dynamic_degree": 34.31,
+    "aesthetic_quality": 58.42,
+    "imaging_quality": 70.97
+   }
+  },
+  {
+   "model": "VISTA",
+   "scores": {
+    "i2v_subject": 93.37,
+    "i2v_background": 92.63,
+    "camera_motion": 34.18,
+    "subject_consistency": 93.75,
+    "background_consistency": 95.49,
+    "motion_smoothness": 97.81,
+    "dynamic_degree": 54.31,
+    "aesthetic_quality": 61.17,
+    "imaging_quality": 72.63
+   }
+  },
+  {
+   "model": "ConsistI2V",
+   "scores": {
+    "i2v_subject": 95.82,
+    "i2v_background": 95.95,
+    "camera_motion": 33.92,
+    "subject_consistency": 95.27,
+    "background_consistency": 98.28,
+    "motion_smoothness": 97.38,
+    "dynamic_degree": 18.62,
+    "aesthetic_quality": 59.0,
+    "imaging_quality": 66.92
+   }
+  },
+  {
+   "model": "VideoCrafter-I2V",
+   "scores": {
+    "i2v_subject": 91.17,
+    "i2v_background": 91.31,
+    "camera_motion": 33.6,
+    "subject_consistency": 97.86,
+    "background_consistency": 98.79,
+    "motion_smoothness": 98.0,
+    "dynamic_degree": 22.6,
+    "aesthetic_quality": 60.78,
+    "imaging_quality": 71.68
+   }
+  },
+  {
+   "model": "CogVideoX1.5-5B-I2V",
+   "scores": {
+    "i2v_subject": 96.46,
+    "i2v_background": 95.5,
+    "camera_motion": 39.71,
+    "subject_consistency": 91.8,
+    "background_consistency": 94.66,
+    "motion_smoothness": 40.98,
+    "dynamic_degree": 62.29,
+    "aesthetic_quality": 70.21,
+    "imaging_quality": 97.07
+   }
+  },
+  {
+   "model": "SVD-XT-1.0",
+   "scores": {
+    "i2v_subject": 97.52,
+    "i2v_background": 97.63,
+    "subject_consistency": 95.52,
+    "background_consistency": 96.61,
+    "motion_smoothness": 98.09,
+    "dynamic_degree": 52.36,
+    "aesthetic_quality": 60.15,
+    "imaging_quality": 69.8
+   }
+  },
+  {
+   "model": "SVD-XT-1.1",
+   "scores": {
+    "i2v_subject": 97.51,
+    "i2v_background": 97.62,
+    "subject_consistency": 95.42,
+    "background_consistency": 96.77,
+    "motion_smoothness": 98.12,
+    "dynamic_degree": 43.17,
+    "aesthetic_quality": 60.23,
+    "imaging_quality": 70.23
+   }
+  }
+ ],
+ "top_total_model": "DreamX-World-1.0",
+ "metric_groups": [
+  [
+   "条件一致性",
+   "用参考图评估主体与背景保持，用提示词检验镜头运动。"
+  ],
+  [
+   "视频质量",
+   "评估生成帧之间的一致性、运动、画质与闪烁，其中闪烁没有官方排名。"
+  ]
+ ]
+}

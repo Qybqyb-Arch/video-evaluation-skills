@@ -1,0 +1,12 @@
+{
+  "name": "vbench2-generation",
+  "arm": "vbench2",
+  "seed": 1101,
+  "payload_template": {
+    "task": "t2va",
+    "conditions": []
+  },
+  "note": "Optional H3 payload defaults. Select the actual generation model and settings for this run.",
+  "endpoint": null,
+  "endpoints": null
+}

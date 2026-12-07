@@ -1,0 +1,479 @@
+{
+ "suite": "VBench 2.0",
+ "tool": "文生视频。18 个维度覆盖人物保真、可控性、创造力、常识与物理规律。",
+ "source": "https://huggingface.co/spaces/Vchitect/VBench_Leaderboard",
+ "snapshot": "2026-11-11",
+ "heading": "VBench 2.0 官方排行榜对比",
+ "metrics": {
+  "Human_Anatomy": {
+   "label": "人体结构",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "Human_Clothes": {
+   "label": "人物服装",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "Human_Identity": {
+   "label": "人物身份",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "Composition": {
+   "label": "组合能力",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "Diversity": {
+   "label": "多样性",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "Mechanics": {
+   "label": "力学",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "Material": {
+   "label": "材质规律",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "Thermotics": {
+   "label": "热学",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "Multi-View_Consistency": {
+   "label": "多视角一致性",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "Dynamic_Spatial_Relationship": {
+   "label": "动态空间关系",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "Dynamic_Attribute": {
+   "label": "动态属性",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "Motion_Order_Understanding": {
+   "label": "运动顺序理解",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "Human_Interaction": {
+   "label": "人物交互",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "Complex_Landscape": {
+   "label": "复杂场景",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "Complex_Plot": {
+   "label": "复杂情节",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "Camera_Motion": {
+   "label": "镜头运动",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "Motion_Rationality": {
+   "label": "运动合理性",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  },
+  "Instance_Preservation": {
+   "label": "实例保持",
+   "unit": "原始分",
+   "factor": 100,
+   "lower": false
+  }
+ },
+ "models": [
+  {
+   "model": "EasyDistill-Wan",
+   "scores": {
+    "Human_Anatomy": 92.86,
+    "Human_Clothes": 100.0,
+    "Human_Identity": 81.24,
+    "Composition": 66.0,
+    "Diversity": 48.92,
+    "Mechanics": 81.97,
+    "Material": 86.87,
+    "Thermotics": 75.91,
+    "Multi-View_Consistency": 19.22,
+    "Dynamic_Spatial_Relationship": 50.24,
+    "Dynamic_Attribute": 57.14,
+    "Motion_Order_Understanding": 34.34,
+    "Human_Interaction": 77.0,
+    "Complex_Landscape": 22.89,
+    "Complex_Plot": 18.57,
+    "Camera_Motion": 62.35,
+    "Motion_Rationality": 59.77,
+    "Instance_Preservation": 89.47
+   }
+  },
+  {
+   "model": "Veo 3",
+   "scores": {
+    "Human_Anatomy": 90.26,
+    "Human_Clothes": 99.53,
+    "Human_Identity": 70.84,
+    "Composition": 68.57,
+    "Diversity": 53.13,
+    "Mechanics": 81.82,
+    "Material": 84.11,
+    "Thermotics": 75.51,
+    "Multi-View_Consistency": 35.95,
+    "Dynamic_Spatial_Relationship": 45.89,
+    "Dynamic_Attribute": 63.74,
+    "Motion_Order_Understanding": 40.4,
+    "Human_Interaction": 80.67,
+    "Complex_Landscape": 21.78,
+    "Complex_Plot": 21.87,
+    "Camera_Motion": 54.94,
+    "Motion_Rationality": 45.98,
+    "Instance_Preservation": 92.98
+   }
+  },
+  {
+   "model": "Vivy-R-Vision-3B",
+   "scores": {
+    "Human_Anatomy": 91.2,
+    "Human_Clothes": 98.6,
+    "Human_Identity": 68.8,
+    "Composition": 63.4,
+    "Diversity": 53.8,
+    "Mechanics": 79.4,
+    "Material": 83.6,
+    "Thermotics": 72.4,
+    "Multi-View_Consistency": 27.8,
+    "Dynamic_Spatial_Relationship": 44.8,
+    "Dynamic_Attribute": 62.4,
+    "Motion_Order_Understanding": 39.8,
+    "Human_Interaction": 81.2,
+    "Complex_Landscape": 21.6,
+    "Complex_Plot": 20.6,
+    "Camera_Motion": 57.2,
+    "Motion_Rationality": 51.2,
+    "Instance_Preservation": 92.4
+   }
+  },
+  {
+   "model": "Vivy-R-Vision-3B",
+   "scores": {
+    "Human_Anatomy": 91.2,
+    "Human_Clothes": 98.6,
+    "Human_Identity": 68.8,
+    "Composition": 63.4,
+    "Diversity": 53.8,
+    "Mechanics": 79.4,
+    "Material": 83.6,
+    "Thermotics": 72.4,
+    "Multi-View_Consistency": 27.8,
+    "Dynamic_Spatial_Relationship": 44.8,
+    "Dynamic_Attribute": 62.4,
+    "Motion_Order_Understanding": 39.8,
+    "Human_Interaction": 81.2,
+    "Complex_Landscape": 21.6,
+    "Complex_Plot": 20.6,
+    "Camera_Motion": 57.2,
+    "Motion_Rationality": 51.2,
+    "Instance_Preservation": 92.4
+   }
+  },
+  {
+   "model": "JT-CV",
+   "scores": {
+    "Human_Anatomy": 93.64,
+    "Human_Clothes": 92.44,
+    "Human_Identity": 64.51,
+    "Composition": 58.75,
+    "Diversity": 44.86,
+    "Mechanics": 76.69,
+    "Material": 81.25,
+    "Thermotics": 66.21,
+    "Multi-View_Consistency": 76.78,
+    "Dynamic_Spatial_Relationship": 44.05,
+    "Dynamic_Attribute": 54.21,
+    "Motion_Order_Understanding": 35.35,
+    "Human_Interaction": 84.67,
+    "Complex_Landscape": 19.11,
+    "Complex_Plot": 14.87,
+    "Camera_Motion": 66.05,
+    "Motion_Rationality": 60.34,
+    "Instance_Preservation": 73.53
+   }
+  },
+  {
+   "model": "ABot-World v0.1",
+   "scores": {
+    "Human_Anatomy": 91.77,
+    "Human_Clothes": 98.05,
+    "Human_Identity": 66.27,
+    "Composition": 55.06,
+    "Diversity": 55.52,
+    "Mechanics": 68.42,
+    "Material": 85.34,
+    "Thermotics": 73.97,
+    "Multi-View_Consistency": 30.72,
+    "Dynamic_Spatial_Relationship": 31.88,
+    "Dynamic_Attribute": 61.9,
+    "Motion_Order_Understanding": 39.39,
+    "Human_Interaction": 80.67,
+    "Complex_Landscape": 21.33,
+    "Complex_Plot": 12.01,
+    "Camera_Motion": 61.73,
+    "Motion_Rationality": 52.87,
+    "Instance_Preservation": 92.98
+   }
+  },
+  {
+   "model": "Vidu Q1 (2025-04-17)",
+   "scores": {
+    "Human_Anatomy": 88.87,
+    "Human_Clothes": 81.54,
+    "Human_Identity": 73.31,
+    "Composition": 60.94,
+    "Diversity": 52.14,
+    "Mechanics": 81.75,
+    "Material": 72.82,
+    "Thermotics": 64.03,
+    "Multi-View_Consistency": 67.92,
+    "Dynamic_Spatial_Relationship": 15.46,
+    "Dynamic_Attribute": 55.68,
+    "Motion_Order_Understanding": 34.01,
+    "Human_Interaction": 73.67,
+    "Complex_Landscape": 17.56,
+    "Complex_Plot": 10.67,
+    "Camera_Motion": 59.88,
+    "Motion_Rationality": 45.4,
+    "Instance_Preservation": 86.55
+   }
+  },
+  {
+   "model": "ToMoviee 2.0",
+   "scores": {
+    "Human_Anatomy": 76.78,
+    "Human_Clothes": 90.1,
+    "Human_Identity": 75.16,
+    "Composition": 51.78,
+    "Diversity": 40.13,
+    "Mechanics": 74.24,
+    "Material": 82.46,
+    "Thermotics": 67.35,
+    "Multi-View_Consistency": 53.84,
+    "Dynamic_Spatial_Relationship": 40.1,
+    "Dynamic_Attribute": 61.17,
+    "Motion_Order_Understanding": 37.71,
+    "Human_Interaction": 75.33,
+    "Complex_Landscape": 17.78,
+    "Complex_Plot": 15.46,
+    "Camera_Motion": 70.06,
+    "Motion_Rationality": 48.85,
+    "Instance_Preservation": 85.96
+   }
+  },
+  {
+   "model": "Wan2.1",
+   "scores": {
+    "Human_Anatomy": 82.59,
+    "Human_Clothes": 96.48,
+    "Human_Identity": 65.73,
+    "Composition": 54.51,
+    "Diversity": 56.0,
+    "Mechanics": 71.74,
+    "Material": 75.68,
+    "Thermotics": 67.16,
+    "Multi-View_Consistency": 36.79,
+    "Dynamic_Spatial_Relationship": 31.4,
+    "Dynamic_Attribute": 45.42,
+    "Motion_Order_Understanding": 35.35,
+    "Human_Interaction": 80.0,
+    "Complex_Landscape": 16.44,
+    "Complex_Plot": 13.14,
+    "Camera_Motion": 39.51,
+    "Motion_Rationality": 39.08,
+    "Instance_Preservation": 88.89
+   }
+  },
+  {
+   "model": "Seedance 1.0 Pro (2025-05-28)",
+   "scores": {
+    "Human_Anatomy": 64.05,
+    "Human_Clothes": 100.0,
+    "Human_Identity": 67.13,
+    "Composition": 51.91,
+    "Diversity": 54.18,
+    "Mechanics": 63.16,
+    "Material": 77.38,
+    "Thermotics": 64.34,
+    "Multi-View_Consistency": 54.37,
+    "Dynamic_Spatial_Relationship": 37.2,
+    "Dynamic_Attribute": 44.32,
+    "Motion_Order_Understanding": 29.63,
+    "Human_Interaction": 79.67,
+    "Complex_Landscape": 16.67,
+    "Complex_Plot": 13.98,
+    "Camera_Motion": 57.41,
+    "Motion_Rationality": 47.7,
+    "Instance_Preservation": 80.92
+   }
+  },
+  {
+   "model": "Kling 1.6",
+   "scores": {
+    "Human_Anatomy": 86.99,
+    "Human_Clothes": 91.75,
+    "Human_Identity": 71.95,
+    "Composition": 43.89,
+    "Diversity": 53.26,
+    "Mechanics": 65.55,
+    "Material": 68.0,
+    "Thermotics": 59.46,
+    "Multi-View_Consistency": 64.38,
+    "Dynamic_Spatial_Relationship": 20.77,
+    "Dynamic_Attribute": 19.41,
+    "Motion_Order_Understanding": 29.29,
+    "Human_Interaction": 72.0,
+    "Complex_Landscape": 17.33,
+    "Complex_Plot": 10.83,
+    "Camera_Motion": 61.73,
+    "Motion_Rationality": 38.51,
+    "Instance_Preservation": 92.4
+   }
+  },
+  {
+   "model": "Sora-480p",
+   "scores": {
+    "Human_Anatomy": 86.45,
+    "Human_Clothes": 98.15,
+    "Human_Identity": 78.57,
+    "Composition": 53.65,
+    "Diversity": 67.48,
+    "Mechanics": 62.22,
+    "Material": 64.94,
+    "Thermotics": 43.36,
+    "Multi-View_Consistency": 58.22,
+    "Dynamic_Spatial_Relationship": 19.81,
+    "Dynamic_Attribute": 8.06,
+    "Motion_Order_Understanding": 15.15,
+    "Human_Interaction": 58.0,
+    "Complex_Landscape": 15.33,
+    "Complex_Plot": 11.11,
+    "Camera_Motion": 27.16,
+    "Motion_Rationality": 34.48,
+    "Instance_Preservation": 94.15
+   }
+  },
+  {
+   "model": "StepVideo",
+   "scores": {
+    "Human_Anatomy": 85.62,
+    "Human_Clothes": 96.04,
+    "Human_Identity": 82.87,
+    "Composition": 35.48,
+    "Diversity": 67.05,
+    "Mechanics": 60.48,
+    "Material": 57.89,
+    "Thermotics": 55.38,
+    "Multi-View_Consistency": 71.98,
+    "Dynamic_Spatial_Relationship": 14.98,
+    "Dynamic_Attribute": 8.06,
+    "Motion_Order_Understanding": 6.83,
+    "Human_Interaction": 54.67,
+    "Complex_Landscape": 7.11,
+    "Complex_Plot": 7.29,
+    "Camera_Motion": 21.6,
+    "Motion_Rationality": 37.36,
+    "Instance_Preservation": 84.21
+   }
+  },
+  {
+   "model": "HunyuanVideo",
+   "scores": {
+    "Human_Anatomy": 88.58,
+    "Human_Clothes": 82.97,
+    "Human_Identity": 75.67,
+    "Composition": 43.96,
+    "Diversity": 39.73,
+    "Mechanics": 76.09,
+    "Material": 64.37,
+    "Thermotics": 56.52,
+    "Multi-View_Consistency": 43.8,
+    "Dynamic_Spatial_Relationship": 21.26,
+    "Dynamic_Attribute": 22.71,
+    "Motion_Order_Understanding": 26.94,
+    "Human_Interaction": 66.67,
+    "Complex_Landscape": 18.89,
+    "Complex_Plot": 9.78,
+    "Camera_Motion": 33.95,
+    "Motion_Rationality": 34.48,
+    "Instance_Preservation": 92.4
+   }
+  },
+  {
+   "model": "CogVideoX-1.5",
+   "scores": {
+    "Human_Anatomy": 59.72,
+    "Human_Clothes": 87.18,
+    "Human_Identity": 69.51,
+    "Composition": 44.7,
+    "Diversity": 42.61,
+    "Mechanics": 80.8,
+    "Material": 83.19,
+    "Thermotics": 67.13,
+    "Multi-View_Consistency": 21.79,
+    "Dynamic_Spatial_Relationship": 19.32,
+    "Dynamic_Attribute": 24.18,
+    "Motion_Order_Understanding": 26.6,
+    "Human_Interaction": 72.33,
+    "Complex_Landscape": 20.0,
+    "Complex_Plot": 11.21,
+    "Camera_Motion": 33.33,
+    "Motion_Rationality": 33.91,
+    "Instance_Preservation": 82.46
+   }
+  }
+ ],
+ "top_total_model": "EasyDistill-Wan",
+ "metric_groups": [
+  [
+   "人物保真",
+   "人体结构、身份和服装。"
+  ],
+  [
+   "创造力与可控性",
+   "组合、多样性及对镜头、时序、动态关系和复杂情节的遵循。"
+  ],
+  [
+   "常识与物理",
+   "实例保持、运动合理性，以及力学、材质、热学和多视角一致性。"
+  ]
+ ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "vbench-subset-20perdim-template",
+  "arm": "cfg",
+  "seed": 1101,
+  "payload_template": {
+    "model": null,
+    "task": "t2va",
+    "conditions": [],
+    "target": {
+      "short_edge": 768,
+      "aspect_ratio": "16:9",
+      "duration_seconds": 5
+    },
+    "cache_dit_enabled": true,
+    "flow_shift": 12.0,
+    "audio_flow_shift": 3.0,
+    "generator_device": "cpu"
+  },
+  "endpoint": null,
+  "endpoints": null,
+  "_endpoint_note": "可选覆盖；默认在每次启动时由 gen_worker_20perdim.py 自动盘点设备并交互选择，再在该设备上发现 H3 端点。端点优先级：CLI --endpoint/--endpoints > H3_ENDPOINTS/VBENCH_H3_ENDPOINTS > 本文件 endpoint/endpoints > 选中设备实时扫描 > 内置兜底。",
+  "note": "三配置（steps20/35/50）每维 20 条公共 prompt 的任务模板；只提供 payload_template / seed，tasks 数组由使用方按 assets/full_meta_20.json 生成。endpoint/endpoints 可留空，由 gen_worker_20perdim.py 在运行时自动发现。",
+  "_device_note": "设备来源：CLI --device > VBENCH_GEN_DEVICE/H3_DEVICE > 自动盘点后交互选择。支持 local（本机）、ssh:<host>（~/.ssh/config 或 VBENCH_GEN_SSH_HOSTS）、http:<url>。"
+}
